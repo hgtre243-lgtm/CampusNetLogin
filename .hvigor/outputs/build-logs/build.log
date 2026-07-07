@@ -27869,3 +27869,1576 @@ Require stack:
 [2026-07-06T20:38:16.313] [DEBUG] debug-file - worker[6] exits with exit code 1.
 [2026-07-06T20:38:16.314] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
 [2026-07-06T20:38:16.315] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-07T10:54:31.647] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-07-07T10:54:31.768] [DEBUG] debug-file - env: daemon=true
+[2026-07-07T10:54:31.649] [DEBUG] debug-file - env: hvigor-config.json5 content = { modelVersion: '5.0.0', dependencies: {} }
+[2026-07-07T10:54:33.163] [DEBUG] debug-file - java daemon tryConnect failed Error: connect ECONNREFUSED 127.0.0.1:45050
+[2026-07-07T10:54:33.407] [DEBUG] debug-file - java daemon started at port 45050 pid 1704
+[2026-07-07T10:54:33.448] [DEBUG] debug-file - session manager: set active socket. socketId=rSKnPMVSDrR-2PM-AAAB
+[2026-07-07T10:54:34.714] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-07T10:54:34.717] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-07-07T10:54:34.718] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-07-07T10:54:34.719] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-07-07T10:54:34.724] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-07-07T10:54:34.727] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-07-07T10:54:34.744] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-07-07T10:54:34.751] [DEBUG] debug-file - Cache service initialization finished in 7 ms 
+[2026-07-07T10:54:34.756] [DEBUG] debug-file - hvigorfile, resolving E:\PhoneAutoConnectWifi\CampusNetLogin\hvigorfile.ts
+[2026-07-07T10:54:40.110] [DEBUG] debug-file - hvigorfile, require result:  {}
+[2026-07-07T10:54:40.110] [DEBUG] debug-file - hvigorfile, binding system plugins {}
+[2026-07-07T10:54:40.111] [DEBUG] debug-file - Starting plugin build process
+[2026-07-07T10:54:40.111] [DEBUG] debug-file - App plugin prepare start...
+[2026-07-07T10:54:40.111] [DEBUG] debug-file - App plugin prepare end...
+[2026-07-07T10:54:40.111] [DEBUG] debug-file - App plugin creating...
+[2026-07-07T10:54:40.368] [DEBUG] debug-file - App plugin register hook start...
+[2026-07-07T10:54:40.368] [DEBUG] debug-file - App plugin register hook end...
+[2026-07-07T10:54:40.368] [DEBUG] debug-file - Plugin build process completed
+[2026-07-07T10:54:40.370] [DEBUG] debug-file - Start initialize project's product build option map with build mode debug.
+[2026-07-07T10:54:40.370] [DEBUG] debug-file - Picking option from product 'default' with build mode 'debug'.
+[2026-07-07T10:54:40.370] [DEBUG] debug-file - Product 'default' build option initialized
+[2026-07-07T10:54:40.370] [DEBUG] debug-file - End initialize project's product build option map with build mode 'debug'.
+[2026-07-07T10:54:40.373] [DEBUG] debug-file - Obtain build option for product 'default'in this build.
+[2026-07-07T10:54:40.375] [DEBUG] debug-file - not found resModel json file in : E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\ohosTest\module.json5
+[2026-07-07T10:54:40.383] [DEBUG] debug-file - E:\PhoneAutoConnectWifi\CampusNetLogin\build\cache\default\remote_hsp\remoteHspCache.json not exists.
+[2026-07-07T10:54:40.386] [DEBUG] debug-file - Local scan or download HarmonyOS sdk components toolchains,ets,js,native,previewer
+[2026-07-07T10:54:40.395] [DEBUG] debug-file - Local scan or download hmscore sdk components toolchains,ets,native
+[2026-07-07T10:54:40.400] [DEBUG] debug-file - Start recording SDK configuration permission data.
+[2026-07-07T10:54:40.449] [DEBUG] debug-file - Sdk init in 65 ms 
+[2026-07-07T10:54:40.458] [DEBUG] debug-file - Project task initialization takes 8 ms 
+[2026-07-07T10:54:40.458] [DEBUG] debug-file - hvigorfile, resolve finished E:\PhoneAutoConnectWifi\CampusNetLogin\hvigorfile.ts
+[2026-07-07T10:54:40.460] [DEBUG] debug-file - hvigorfile, resolving E:\PhoneAutoConnectWifi\CampusNetLogin\entry\hvigorfile.ts
+[2026-07-07T10:54:40.468] [DEBUG] debug-file - hvigorfile, require result:  {}
+[2026-07-07T10:54:40.469] [DEBUG] debug-file - hvigorfile, binding system plugins {}
+[2026-07-07T10:54:40.469] [DEBUG] debug-file - Starting plugin build process
+[2026-07-07T10:54:40.469] [DEBUG] debug-file - Hap plugin creating...
+[2026-07-07T10:54:40.472] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\hooks\cangjie-register.js
+- D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\strategy\stage-init-strategy.js
+- D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\builder\abstract-plugin-builder.js
+- D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\builder\app-plugin-builder.js
+- D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js
+- D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\index.js
+- E:\PhoneAutoConnectWifi\CampusNetLogin\hvigorfile.ts
+- D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js
+- D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\boot\index.js
+- D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\daemon\cluster\worker-process-lifecycle.js
+- D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\daemon\process\daemon-process-boot-script.js
+[2026-07-07T10:54:40.491] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2026-07-07T10:54:40.492] [DEBUG] debug-file - Target 'default' config initialized
+[2026-07-07T10:54:40.493] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-07-07T10:54:40.493] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
+[2026-07-07T10:54:40.493] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
+[2026-07-07T10:54:40.493] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2026-07-07T10:54:40.493] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=release
+[2026-07-07T10:54:40.493] [DEBUG] debug-file - Target 'default' config initialized
+[2026-07-07T10:54:40.494] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-07-07T10:54:40.494] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
+[2026-07-07T10:54:40.494] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
+[2026-07-07T10:54:40.494] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2026-07-07T10:54:40.494] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2026-07-07T10:54:40.495] [DEBUG] debug-file - Target 'default' config initialized
+[2026-07-07T10:54:40.495] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-07-07T10:54:40.495] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
+[2026-07-07T10:54:40.495] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
+[2026-07-07T10:54:40.495] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2026-07-07T10:54:40.496] [DEBUG] debug-file - Obtain build option for module 'entry' target 'default'in this build.
+[2026-07-07T10:54:40.505] [DEBUG] debug-file - Module entry task initialization takes 8 ms 
+[2026-07-07T10:54:40.505] [DEBUG] debug-file - Hap plugin register hook start...
+[2026-07-07T10:54:40.506] [DEBUG] debug-file - Hap plugin register hook end...
+[2026-07-07T10:54:40.506] [DEBUG] debug-file - Plugin build process completed
+[2026-07-07T10:54:40.506] [DEBUG] debug-file - hvigorfile, resolve finished E:\PhoneAutoConnectWifi\CampusNetLogin\entry\hvigorfile.ts
+[2026-07-07T10:54:40.551] [DEBUG] debug-file - hvigorfile, resolve hvigorfile dependencies in 44 ms 
+[2026-07-07T10:54:40.551] [DEBUG] debug-file - project has submodules:entry
+[2026-07-07T10:54:40.554] [DEBUG] debug-file - start to load updatedOhPackageInfo to the disk
+[2026-07-07T10:54:40.561] [DEBUG] debug-file - load to the disk finished
+[2026-07-07T10:54:40.563] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-07-07T10:54:40.572] [DEBUG] debug-file - Module CampusNetLogin Collected Dependency: 
+[2026-07-07T10:54:40.572] [DEBUG] debug-file - Module CampusNetLogin's total dependency: 0
+[2026-07-07T10:54:40.574] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-07-07T10:54:40.578] [DEBUG] debug-file - Module entry Collected Dependency: 
+[2026-07-07T10:54:40.578] [DEBUG] debug-file - Module entry's total dependency: 0
+[2026-07-07T10:54:40.584] [DEBUG] debug-file - Configuration phase cost:5 s 831 ms 
+[2026-07-07T10:54:40.588] [DEBUG] debug-file - Configuration task cost before running: 5 s 859 ms 
+[2026-07-07T10:54:40.589] [DEBUG] debug-file - Executing task :entry:clean
+[2026-07-07T10:54:40.590] [DEBUG] debug-file - clean: Worker pool is inactive.
+[2026-07-07T10:54:40.696] [DEBUG] debug-file - entry : clean cost memory 2.429412841796875
+[2026-07-07T10:54:40.697] [DEBUG] debug-file - runTaskFromQueue task cost before running: 5 s 968 ms 
+[2026-07-07T10:54:40.697] [INFO] debug-file - Finished :entry:clean... after 108 ms 
+[2026-07-07T10:54:40.706] [DEBUG] debug-file - Executing task :entry:default@PreBuild
+[2026-07-07T10:54:40.712] [DEBUG] debug-file - Task 'entry:default@PreBuild' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:54:40.726] [DEBUG] debug-file - entry:default@PreBuild is not up-to-date, since the task snapshots are different.
+[2026-07-07T10:54:40.726] [DEBUG] debug-file - Incremental task entry:default@PreBuild pre-execution cost: 9 ms .
+[2026-07-07T10:54:40.943] [DEBUG] debug-file - current product is not Atomic service.
+[2026-07-07T10:54:40.944] [DEBUG] debug-file - Use tool [win32: JAVA_HOME, CLASSPATH]
+ [
+  { JAVA_HOME: 'D:\\Program Files\\Huawei\\DevEco Studio\\jbr' },
+  { CLASSPATH: undefined }
+]
+[2026-07-07T10:54:40.944] [DEBUG] debug-file - Use tool [win32: NODE_HOME]
+ [
+  {
+    NODE_HOME: 'D:\\Program Files\\Huawei\\DevEco Studio\\tools\\node'
+  }
+]
+[2026-07-07T10:54:40.945] [DEBUG] debug-file - entry : default@PreBuild cost memory 0.0824127197265625
+[2026-07-07T10:54:40.945] [DEBUG] debug-file - runTaskFromQueue task cost before running: 6 s 217 ms 
+[2026-07-07T10:54:40.948] [INFO] debug-file - Finished :entry:default@PreBuild... after 240 ms 
+[2026-07-07T10:54:40.950] [DEBUG] debug-file - Executing task :entry:default@CreateModuleInfo
+[2026-07-07T10:54:40.951] [DEBUG] debug-file - Task 'entry:default@CreateModuleInfo' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:54:40.951] [DEBUG] debug-file - entry : default@CreateModuleInfo cost memory 0.04781341552734375
+[2026-07-07T10:54:40.951] [DEBUG] debug-file - runTaskFromQueue task cost before running: 6 s 222 ms 
+[2026-07-07T10:54:40.951] [INFO] debug-file - Finished :entry:default@CreateModuleInfo... after 2 ms 
+[2026-07-07T10:54:40.955] [DEBUG] debug-file - Executing task :entry:default@GenerateMetadata
+[2026-07-07T10:54:40.956] [DEBUG] debug-file - Task 'entry:default@GenerateMetadata' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:54:40.958] [DEBUG] debug-file - entry:default@GenerateMetadata is not up-to-date, since the output file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\hap_metadata\default\output_metadata.json' does not exist.
+[2026-07-07T10:54:40.958] [DEBUG] debug-file - Incremental task entry:default@GenerateMetadata pre-execution cost: 1 ms .
+[2026-07-07T10:54:40.963] [DEBUG] debug-file - entry : default@GenerateMetadata cost memory 0.4713287353515625
+[2026-07-07T10:54:40.963] [DEBUG] debug-file - runTaskFromQueue task cost before running: 6 s 234 ms 
+[2026-07-07T10:54:40.964] [INFO] debug-file - Finished :entry:default@GenerateMetadata... after 8 ms 
+[2026-07-07T10:54:40.966] [DEBUG] debug-file - Executing task :entry:default@ConfigureCmake
+[2026-07-07T10:54:40.967] [DEBUG] debug-file - entry : default@ConfigureCmake cost memory 0.016082763671875
+[2026-07-07T10:54:40.967] [DEBUG] debug-file - runTaskFromQueue task cost before running: 6 s 238 ms 
+[2026-07-07T10:54:40.967] [INFO] debug-file - Finished :entry:default@ConfigureCmake... after 1 ms 
+[2026-07-07T10:54:40.970] [DEBUG] debug-file - Executing task :entry:default@MergeProfile
+[2026-07-07T10:54:40.971] [DEBUG] debug-file - Task 'entry:default@MergeProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:54:40.973] [DEBUG] debug-file - entry:default@MergeProfile is not up-to-date, since the output file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\merge_profile\default\module.json' does not exist.
+[2026-07-07T10:54:40.973] [DEBUG] debug-file - Incremental task entry:default@MergeProfile pre-execution cost: 2 ms .
+[2026-07-07T10:54:40.974] [DEBUG] debug-file - Change app api release type with 'Release'
+[2026-07-07T10:54:40.974] [DEBUG] debug-file - Change app compile API version with '6.0.2.130'
+[2026-07-07T10:54:40.974] [DEBUG] debug-file - Change app target API version with '50000012'
+[2026-07-07T10:54:40.975] [DEBUG] debug-file - Change app minimum API version with '50000012'
+[2026-07-07T10:54:40.975] [DEBUG] debug-file - Use cli appEnvironment
+[2026-07-07T10:54:40.979] [DEBUG] debug-file - entry : default@MergeProfile cost memory 0.2344818115234375
+[2026-07-07T10:54:40.979] [DEBUG] debug-file - runTaskFromQueue task cost before running: 6 s 250 ms 
+[2026-07-07T10:54:40.979] [INFO] debug-file - Finished :entry:default@MergeProfile... after 10 ms 
+[2026-07-07T10:54:40.981] [DEBUG] debug-file - Executing task :entry:default@CreateBuildProfile
+[2026-07-07T10:54:40.982] [DEBUG] debug-file - Task 'entry:default@CreateBuildProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:54:40.983] [DEBUG] debug-file - entry:default@CreateBuildProfile is not up-to-date, since the output file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\generated\profile\default\BuildProfile.ets' does not exist.
+[2026-07-07T10:54:40.983] [DEBUG] debug-file - Incremental task entry:default@CreateBuildProfile pre-execution cost: 1 ms .
+[2026-07-07T10:54:40.986] [DEBUG] debug-file - entry : default@CreateBuildProfile cost memory 0.1109619140625
+[2026-07-07T10:54:40.986] [DEBUG] debug-file - runTaskFromQueue task cost before running: 6 s 257 ms 
+[2026-07-07T10:54:40.986] [INFO] debug-file - Finished :entry:default@CreateBuildProfile... after 5 ms 
+[2026-07-07T10:54:40.987] [DEBUG] debug-file - Executing task :entry:default@PreCheckSyscap
+[2026-07-07T10:54:40.988] [DEBUG] debug-file - entry : default@PreCheckSyscap cost memory 0.01625823974609375
+[2026-07-07T10:54:40.988] [DEBUG] debug-file - runTaskFromQueue task cost before running: 6 s 259 ms 
+[2026-07-07T10:54:40.988] [INFO] debug-file - Finished :entry:default@PreCheckSyscap... after 1 ms 
+[2026-07-07T10:54:40.991] [DEBUG] debug-file - Executing task :entry:default@GeneratePkgContextInfo
+[2026-07-07T10:54:40.999] [DEBUG] debug-file - Task 'entry:default@GeneratePkgContextInfo' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:54:40.999] [DEBUG] debug-file - entry:default@GeneratePkgContextInfo is not up-to-date, since the output file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default\pkgContextInfo.json' does not exist.
+[2026-07-07T10:54:41.000] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgContextInfo pre-execution cost: 1 ms .
+[2026-07-07T10:54:41.000] [DEBUG] debug-file - entry : default@GeneratePkgContextInfo cost memory 0.461090087890625
+[2026-07-07T10:54:41.001] [DEBUG] debug-file - runTaskFromQueue task cost before running: 6 s 272 ms 
+[2026-07-07T10:54:41.001] [INFO] debug-file - Finished :entry:default@GeneratePkgContextInfo... after 10 ms 
+[2026-07-07T10:54:41.005] [DEBUG] debug-file - Executing task :entry:default@ProcessIntegratedHsp
+[2026-07-07T10:54:41.006] [DEBUG] debug-file - entry:default@ProcessIntegratedHsp is not up-to-date, since the output file 'E:\PhoneAutoConnectWifi\CampusNetLogin\build\cache\default\integrated_hsp\integratedHspCache.json' does not exist.
+[2026-07-07T10:54:41.006] [DEBUG] debug-file - Incremental task entry:default@ProcessIntegratedHsp pre-execution cost: 1 ms .
+[2026-07-07T10:54:41.006] [DEBUG] debug-file - entry : default@ProcessIntegratedHsp cost memory 0.061492919921875
+[2026-07-07T10:54:41.006] [DEBUG] debug-file - runTaskFromQueue task cost before running: 6 s 277 ms 
+[2026-07-07T10:54:41.006] [INFO] debug-file - Finished :entry:default@ProcessIntegratedHsp... after 2 ms 
+[2026-07-07T10:54:41.008] [DEBUG] debug-file - Executing task :entry:default@BuildNativeWithCmake
+[2026-07-07T10:54:41.008] [DEBUG] debug-file - entry : default@BuildNativeWithCmake cost memory 0.01758575439453125
+[2026-07-07T10:54:41.008] [DEBUG] debug-file - runTaskFromQueue task cost before running: 6 s 280 ms 
+[2026-07-07T10:54:41.009] [INFO] debug-file - Finished :entry:default@BuildNativeWithCmake... after 1 ms 
+[2026-07-07T10:54:41.010] [DEBUG] debug-file - Executing task :entry:default@MakePackInfo
+[2026-07-07T10:54:41.013] [DEBUG] debug-file - entry:default@MakePackInfo is not up-to-date, since the output file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\outputs\default\pack.info' does not exist.
+[2026-07-07T10:54:41.013] [DEBUG] debug-file - Incremental task entry:default@MakePackInfo pre-execution cost: 3 ms .
+[2026-07-07T10:54:41.015] [DEBUG] debug-file - Module Pack Info:  {
+  summary: {
+    app: { bundleName: 'c***n', bundleType: 'app', version: [Object] },
+    modules: [ [Object] ]
+  },
+  packages: [
+    {
+      deviceType: [Array],
+      moduleType: 'entry',
+      deliveryWithInstall: true,
+      name: 'entry-default'
+    }
+  ]
+}
+[2026-07-07T10:54:41.018] [DEBUG] debug-file - entry : default@MakePackInfo cost memory 0.1896820068359375
+[2026-07-07T10:54:41.018] [DEBUG] debug-file - runTaskFromQueue task cost before running: 6 s 289 ms 
+[2026-07-07T10:54:41.018] [INFO] debug-file - Finished :entry:default@MakePackInfo... after 8 ms 
+[2026-07-07T10:54:41.020] [DEBUG] debug-file - Executing task :entry:default@SyscapTransform
+[2026-07-07T10:54:41.021] [DEBUG] debug-file - File: 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\main\syscap.json' from 'sysCapJsonPath' is not exists, just ignore.
+[2026-07-07T10:54:41.023] [DEBUG] debug-file - Task 'entry:default@SyscapTransform' cost while wrapping incremental declarations: 3 ms 
+[2026-07-07T10:54:41.047] [DEBUG] debug-file - entry:default@SyscapTransform is not up-to-date, since the output file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\syscap\default\rpcid.sc' does not exist.
+[2026-07-07T10:54:41.048] [DEBUG] debug-file - Incremental task entry:default@SyscapTransform pre-execution cost: 24 ms .
+[2026-07-07T10:54:41.048] [DEBUG] debug-file - entry : default@SyscapTransform cost memory 0.16561126708984375
+[2026-07-07T10:54:41.049] [DEBUG] debug-file - runTaskFromQueue task cost before running: 6 s 320 ms 
+[2026-07-07T10:54:41.049] [INFO] debug-file - Finished :entry:default@SyscapTransform... after 29 ms 
+[2026-07-07T10:54:41.052] [DEBUG] debug-file - Executing task :entry:default@ProcessProfile
+[2026-07-07T10:54:41.054] [DEBUG] debug-file - Task 'entry:default@ProcessProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:54:41.055] [DEBUG] debug-file - entry:default@ProcessProfile is not up-to-date, since the input file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\merge_profile\default\module.json' has been changed.
+[2026-07-07T10:54:41.055] [DEBUG] debug-file - Incremental task entry:default@ProcessProfile pre-execution cost: 1 ms .
+[2026-07-07T10:54:41.059] [DEBUG] debug-file - [
+  'D:\\Program Files\\Huawei\\DevEco Studio\\tools\\node\\node.exe',
+  'D:\\Program Files\\Huawei\\DevEco Studio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\bin\\ark\\ts2abc.js',
+  '--target-api-version',
+  '12',
+  '--target-api-sub-version',
+  'beta1'
+]
+[2026-07-07T10:54:42.509] [DEBUG] debug-file - 12.0.2.0
+[2026-07-07T10:54:42.512] [DEBUG] debug-file - No need to add fake ui ability because of not in preview process.
+[2026-07-07T10:54:42.514] [DEBUG] debug-file - entry : default@ProcessProfile cost memory 1.937591552734375
+[2026-07-07T10:54:42.514] [DEBUG] debug-file - runTaskFromQueue task cost before running: 7 s 786 ms 
+[2026-07-07T10:54:42.515] [INFO] debug-file - Finished :entry:default@ProcessProfile... after 1 s 463 ms 
+[2026-07-07T10:54:42.516] [DEBUG] debug-file - Executing task :entry:default@ProcessRouterMap
+[2026-07-07T10:54:42.519] [DEBUG] debug-file - entry:default@ProcessRouterMap is not up-to-date, since the input file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default\pkgContextInfo.json' has been changed.
+[2026-07-07T10:54:42.519] [DEBUG] debug-file - Incremental task entry:default@ProcessRouterMap pre-execution cost: 2 ms .
+[2026-07-07T10:54:42.523] [DEBUG] debug-file - entry : default@ProcessRouterMap cost memory 0.41344451904296875
+[2026-07-07T10:54:42.524] [DEBUG] debug-file - runTaskFromQueue task cost before running: 7 s 795 ms 
+[2026-07-07T10:54:42.524] [INFO] debug-file - Finished :entry:default@ProcessRouterMap... after 8 ms 
+[2026-07-07T10:54:42.526] [DEBUG] debug-file - Executing task :entry:default@ProcessShareConfig
+[2026-07-07T10:54:42.528] [DEBUG] debug-file - entry:default@ProcessShareConfig is not up-to-date, since the input file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default\pkgContextInfo.json' has been changed.
+[2026-07-07T10:54:42.528] [DEBUG] debug-file - Incremental task entry:default@ProcessShareConfig pre-execution cost: 2 ms .
+[2026-07-07T10:54:42.531] [DEBUG] debug-file - entry : default@ProcessShareConfig cost memory 0.1492156982421875
+[2026-07-07T10:54:42.531] [DEBUG] debug-file - runTaskFromQueue task cost before running: 7 s 802 ms 
+[2026-07-07T10:54:42.531] [INFO] debug-file - Finished :entry:default@ProcessShareConfig... after 6 ms 
+[2026-07-07T10:54:42.533] [DEBUG] debug-file - Executing task :entry:default@ProcessStartupConfig
+[2026-07-07T10:54:42.533] [DEBUG] debug-file - Task 'entry:default@ProcessStartupConfig' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:54:42.534] [DEBUG] debug-file - entry:default@ProcessStartupConfig is not up-to-date, since the input file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default\pkgContextInfo.json' has been changed.
+[2026-07-07T10:54:42.534] [DEBUG] debug-file - Incremental task entry:default@ProcessStartupConfig pre-execution cost: 1 ms .
+[2026-07-07T10:54:42.535] [DEBUG] debug-file - entry : default@ProcessStartupConfig cost memory 0.13959503173828125
+[2026-07-07T10:54:42.535] [DEBUG] debug-file - runTaskFromQueue task cost before running: 7 s 807 ms 
+[2026-07-07T10:54:42.536] [INFO] debug-file - Finished :entry:default@ProcessStartupConfig... after 3 ms 
+[2026-07-07T10:54:42.538] [DEBUG] debug-file - Executing task :entry:default@BuildNativeWithNinja
+[2026-07-07T10:54:42.540] [DEBUG] debug-file - entry : default@BuildNativeWithNinja cost memory 0.02916717529296875
+[2026-07-07T10:54:42.540] [DEBUG] debug-file - runTaskFromQueue task cost before running: 7 s 811 ms 
+[2026-07-07T10:54:42.541] [INFO] debug-file - Finished :entry:default@BuildNativeWithNinja... after 3 ms 
+[2026-07-07T10:54:42.543] [DEBUG] debug-file - restool module names: entry; moduleName=entry, taskName=default@ProcessResource
+[2026-07-07T10:54:42.546] [DEBUG] debug-file - Executing task :entry:default@ProcessResource
+[2026-07-07T10:54:42.546] [DEBUG] debug-file - Task 'entry:default@ProcessResource' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:54:42.547] [DEBUG] debug-file - entry:default@ProcessResource is not up-to-date, since the output file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\resConfig.json' does not exist.
+[2026-07-07T10:54:42.547] [DEBUG] debug-file - Incremental task entry:default@ProcessResource pre-execution cost: 1 ms .
+[2026-07-07T10:54:42.549] [DEBUG] debug-file - entry : default@ProcessResource cost memory 0.14928436279296875
+[2026-07-07T10:54:42.550] [DEBUG] debug-file - runTaskFromQueue task cost before running: 7 s 822 ms 
+[2026-07-07T10:54:42.552] [INFO] debug-file - Finished :entry:default@ProcessResource... after 6 ms 
+[2026-07-07T10:54:42.556] [DEBUG] debug-file - Executing task :entry:default@GenerateLoaderJson
+[2026-07-07T10:54:42.557] [DEBUG] debug-file - Task 'entry:default@GenerateLoaderJson' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:54:42.566] [DEBUG] debug-file - entry:default@GenerateLoaderJson is not up-to-date, since the input file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default\pkgContextInfo.json' has been changed.
+[2026-07-07T10:54:42.566] [DEBUG] debug-file - Incremental task entry:default@GenerateLoaderJson pre-execution cost: 4 ms .
+[2026-07-07T10:54:42.571] [DEBUG] debug-file - entry : default@GenerateLoaderJson cost memory 0.4113311767578125
+[2026-07-07T10:54:42.571] [DEBUG] debug-file - runTaskFromQueue task cost before running: 7 s 842 ms 
+[2026-07-07T10:54:42.574] [INFO] debug-file - Finished :entry:default@GenerateLoaderJson... after 16 ms 
+[2026-07-07T10:54:42.575] [DEBUG] debug-file - Executing task :entry:default@ProcessLibs
+[2026-07-07T10:54:42.577] [DEBUG] debug-file - entry:default@ProcessLibs is not up-to-date, since the output file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\libs\default' does not exist.
+[2026-07-07T10:54:42.577] [DEBUG] debug-file - Incremental task entry:default@ProcessLibs pre-execution cost: 2 ms .
+[2026-07-07T10:54:42.582] [DEBUG] debug-file - Worker dispatch failed, running processLibs on main thread.
+[2026-07-07T10:54:42.584] [DEBUG] debug-file - entry : default@ProcessLibs cost memory 0.3167877197265625
+[2026-07-07T10:54:42.584] [DEBUG] debug-file - runTaskFromQueue task cost before running: 7 s 855 ms 
+[2026-07-07T10:54:42.585] [INFO] debug-file - Finished :entry:default@ProcessLibs... after 10 ms 
+[2026-07-07T10:54:42.587] [DEBUG] debug-file - restool module names: entry; moduleName=entry, taskName=default@CompileResource
+[2026-07-07T10:54:42.588] [DEBUG] debug-file - Executing task :entry:default@CompileResource
+[2026-07-07T10:54:42.595] [DEBUG] debug-file - entry:default@CompileResource is not up-to-date, since the input file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\process_profile\default\module.json' has been changed.
+[2026-07-07T10:54:42.595] [DEBUG] debug-file - Incremental task entry:default@CompileResource pre-execution cost: 5 ms .
+[2026-07-07T10:54:42.604] [DEBUG] debug-file - Use tool [D:\Program Files\Huawei\DevEco Studio\sdk\default\openharmony\toolchains\restool.exe]
+ [
+  'D:\\Program Files\\Huawei\\DevEco Studio\\sdk\\default\\openharmony\\toolchains\\restool.exe',
+  '-l',
+  'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\res\\default\\resConfig.json'
+]
+[2026-07-07T10:54:42.606] [DEBUG] debug-file - current process  memoryUsage: {
+  rss: 274513920,
+  heapTotal: 170307584,
+  heapUsed: 145865496,
+  external: 3081106,
+  arrayBuffers: 179895
+} os memoryUsage :15.614753723144531
+[2026-07-07T10:54:43.502] [DEBUG] debug-file - Info: Pack: normal pack mode
+
+[2026-07-07T10:54:43.586] [DEBUG] debug-file - Info: hardware concurrency count is : 8
+Info: thread count is : 8
+
+[2026-07-07T10:54:43.586] [DEBUG] debug-file - Info: thread pool is started
+
+[2026-07-07T10:54:43.588] [DEBUG] debug-file - Info: GenericCompiler::CompileFiles
+
+[2026-07-07T10:54:43.596] [DEBUG] debug-file - Info: GenericCompiler::CompileFiles
+
+[2026-07-07T10:54:43.600] [DEBUG] debug-file - Info: GenericCompiler::CompileFiles
+
+[2026-07-07T10:54:43.610] [DEBUG] debug-file - 07-07 10:54:43.610 16608 22452 E C01400/ImageTranscoderUtils: DecodeToRGBA IN
+07-07 10:54:43.610 16608 22452 E C01400/ImageTranscoderUtils: ImageFilter IN E:\PhoneAutoConnectWifi\CampusNetLogin\AppScope\resources\base\media\app_icon.png
+
+[2026-07-07T10:54:43.610] [DEBUG] debug-file - 07-07 10:54:43.610 16608 22452 E C01400/ImageTranscoder: TranscodeSLR Only zoom-out is supported.
+Warning: ScaleImage failed, error message: INVALID_PARAMETERS, file path = E:\PhoneAutoConnectWifi\CampusNetLogin\AppScope\resources\base\media\app_icon.png
+
+[2026-07-07T10:54:43.612] [DEBUG] debug-file - 07-07 10:54:43.612 16608 22452 E C01400/ImageTranscoderUtils: DecodeToRGBA IN
+07-07 10:54:43.612 16608 22452 E C01400/ImageTranscoderUtils: ImageFilter IN E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\main\resources\base\media\icon.png
+
+[2026-07-07T10:54:43.820] [DEBUG] debug-file - Warning: The width or height of the png file referenced by the icon exceeds the limit (41 pixels)
+at E:\PhoneAutoConnectWifi\CampusNetLogin\AppScope\resources\base\media\app_icon.png
+
+[2026-07-07T10:54:43.820] [DEBUG] debug-file - Warning: The width or height of the png file referenced by the icon exceeds the limit (41 pixels)
+at E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\main\resources\base\media\icon.png
+Warning: The width or height of the png file referenced by the startWindowIcon exceeds the limit (144 pixels)
+at E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\main\resources\base\media\icon.png
+
+[2026-07-07T10:54:43.822] [DEBUG] debug-file - Info: restool resources compile success.
+
+[2026-07-07T10:54:43.822] [DEBUG] debug-file - Info: thread pool is stopped
+
+[2026-07-07T10:54:43.900] [DEBUG] debug-file - entry : default@CompileResource cost memory 1.4035568237304688
+[2026-07-07T10:54:43.900] [DEBUG] debug-file - runTaskFromQueue task cost before running: 9 s 171 ms 
+[2026-07-07T10:54:43.903] [INFO] debug-file - Finished :entry:default@CompileResource... after 1 s 312 ms 
+[2026-07-07T10:54:43.905] [DEBUG] debug-file - Executing task :entry:default@DoNativeStrip
+[2026-07-07T10:54:43.906] [DEBUG] debug-file - Task 'entry:default@DoNativeStrip' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:54:43.907] [DEBUG] debug-file - entry:default@DoNativeStrip is not up-to-date, since the output file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\stripped_native_libs\default' does not exist.
+[2026-07-07T10:54:43.907] [DEBUG] debug-file - Incremental task entry:default@DoNativeStrip pre-execution cost: 1 ms .
+[2026-07-07T10:54:43.911] [DEBUG] debug-file - entry : default@DoNativeStrip cost memory 0.1008148193359375
+[2026-07-07T10:54:43.911] [DEBUG] debug-file - runTaskFromQueue task cost before running: 9 s 182 ms 
+[2026-07-07T10:54:43.911] [INFO] debug-file - Finished :entry:default@DoNativeStrip... after 6 ms 
+[2026-07-07T10:54:43.914] [DEBUG] debug-file - Executing task :entry:default@CompileArkTS
+[2026-07-07T10:54:43.915] [DEBUG] debug-file - obfuscationOptions: undefined
+[2026-07-07T10:54:43.917] [DEBUG] debug-file - Task 'entry:default@CompileArkTS' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:54:43.926] [DEBUG] debug-file - entry:default@CompileArkTS is not up-to-date, since the input file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default' has been changed.
+[2026-07-07T10:54:43.926] [DEBUG] debug-file - Incremental task entry:default@CompileArkTS pre-execution cost: 6 ms .
+[2026-07-07T10:54:43.946] [DEBUG] debug-file - build config:
+[2026-07-07T10:54:43.946] [DEBUG] debug-file - {
+  moduleType: 'entry',
+  perf: 0,
+  targetName: '.default',
+  packageManagerType: 'ohpm',
+  localPropertiesPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\local.properties',
+  isPreview: false,
+  isOhosTest: false,
+  isLocalTest: false,
+  buildMode: 'Debug',
+  hotReloadBuild: undefined,
+  watchMode: 'false',
+  aceProfilePath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\res\\default\\resources\\base\\profile',
+  etsLoaderPath: 'D:\\Program Files\\Huawei\\DevEco Studio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader',
+  modulePath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry',
+  testFrameworkPar: {
+    testMode: undefined,
+    coveragePathFilter: undefined,
+    coverageMode: undefined
+  },
+  needCoverageInsert: false,
+  debugLine: false,
+  projectTopDir: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin',
+  compileSdkVersion: 22,
+  compatibleSdkVersion: 12,
+  originCompatibleSdkVersion: '5.0.0(12)',
+  compatibleSdkVersionStage: 'beta1',
+  bundleName: 'c***n',
+  etsLoaderVersion: '6.0.2.130',
+  etsLoaderReleaseType: 'Release',
+  aotCompileMode: 'type',
+  apPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\modules.ap',
+  entryModuleName: 'entry',
+  entryModuleVersion: '1.0.0',
+  entryPackageName: 'entry',
+  allModuleNameHash: '3977805de0cea42d482999ae060e94cbe1be68ef2329375e836440901d93fba1',
+  externalApiPaths: [
+    'D:\\Program Files\\Huawei\\DevEco Studio\\sdk\\default\\hms\\ets'
+  ],
+  compilerTypes: [],
+  isCrossplatform: false,
+  hvigorPluginFile: undefined,
+  compilePluginPath: undefined,
+  buildGeneratedProfilePath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\generated\\profile\\default',
+  bundleType: 'app',
+  arkTSVersion: undefined,
+  apiVersion: 22,
+  needCompleteSourcesMap: false,
+  isFaMode: false,
+  buildDir: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build',
+  deviceTypes: [ 'phone', 'tablet' ],
+  pkgContextInfo: {
+    '@ohos/hypium': {
+      packageName: '@ohos/hypium',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.19',
+      entryPath: 'index.js',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    entry: {
+      packageName: 'entry',
+      bundleName: '*****',
+      moduleName: '',
+      version: '',
+      entryPath: 'src/main/',
+      isSO: false,
+      dependencyAlias: ''
+    }
+  },
+  ohPackagePathMap: {},
+  dependencyAliasMap: {},
+  permission: {
+    requestPermissions: [ [Object], [Object], [Object], [Object] ],
+    definePermissions: undefined
+  },
+  useGetCurrentBundleName: false,
+  projectArkOption: { obfuscation: { ruleOptions: [Object] } },
+  sourceMapDir: undefined,
+  branchElimination: false,
+  transformLib: undefined,
+  tsImportSendable: false,
+  resolveConflictMode: true,
+  depName2RootPath: {},
+  depName2DepInfo: {},
+  rootPathSet: [ 'E:\\PhoneAutoConnectWifi\\CampusNetLogin' ],
+  useNativeResolver: true,
+  shouldEmitJs: true,
+  useTscResolve: false,
+  singleFileEmit: false,
+  userProjectConfig: {
+    autoLazyImport: false,
+    allowEmptyBundleName: false,
+    reExportCheckMode: 'noCheck',
+    executionMode: 'memory',
+    usePathPlaceholder: false,
+    writeRollupCache: true,
+    isExpandImportEnabled: false,
+    expandImportExclude: '',
+    lazyImportExclude: '',
+    lazyImportInclude: '',
+    ignoreCrossplatformCheck: false,
+    isHarDeduplicateEnabled: false,
+    skipOhModulesLint: false,
+    enableStrictCheckOHModule: false,
+    disableSendableCheckRules: [],
+    useDeclarationFileSignature: false,
+    customizedOptions: undefined,
+    integratedHsp: false,
+    isPreloadSoEnabled: false
+  },
+  executionMode: 'memory',
+  arkCompileCachePath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule',
+  autoLazyFilter: undefined,
+  isHarDeduplicateEnabled: false,
+  intermediateHarDuplicateDirPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\har_duplicate\\default',
+  autoLazyImport: false,
+  allowEmptyBundleName: false,
+  reExportCheckMode: 'noCheck',
+  usePathPlaceholder: false,
+  writeRollupCache: true,
+  isExpandImportEnabled: false,
+  expandImportExclude: '',
+  lazyImportExclude: '',
+  lazyImportInclude: '',
+  ignoreCrossplatformCheck: false,
+  skipOhModulesLint: false,
+  enableStrictCheckOHModule: false,
+  disableSendableCheckRules: [],
+  useDeclarationFileSignature: false,
+  customizedOptions: undefined,
+  integratedHsp: false,
+  isPreloadSoEnabled: false,
+  strictMode: {
+    caseSensitiveCheck: true,
+    useNormalizedOHMUrl: true,
+    noExternalImportByPath: true
+  },
+  useNormalizedOHMUrl: true,
+  caseSensitiveCheck: true,
+  aceModuleJsonPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\res\\default\\ark_module.json',
+  appResource: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\res\\default\\ResourceTable.txt',
+  rawFileResource: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\res\\default\\resources\\rawfile',
+  resourceTableHash: '1e62972318d51eb65b9ead8c7db943b9f9ba522a9790af95bc564c24d5822369',
+  runtimeOS: 'HarmonyOS',
+  sdkInfo: 'false:22:6.0.2.130:Release',
+  aceModuleRoot: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\src\\main\\ets',
+  compileMode: 'esmodule',
+  aceSuperVisualPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\src\\main\\supervisual',
+  aceBuildJson: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\loader\\default\\loader.json',
+  cachePath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule\\debug',
+  aceModuleBuild: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\loader_out\\default\\ets',
+  supportChunks: true,
+  declaredFilesPath: undefined,
+  shouldCollectDirectImportees: false,
+  isByteCodeHarOptimize: false,
+  expandImportPath: undefined,
+  pkgNameToPkgBriefInfo: {
+    entry: {
+      pkgRoot: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry',
+      originalSourceRoots: undefined,
+      sourceRoots: [Array],
+      pkgName: 'entry'
+    }
+  },
+  projectModel: {
+    'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\src\\main': {
+      moduleName: 'entry',
+      modulePkgPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry',
+      belongProjectPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin'
+    },
+    'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\.test\\default\\intermediates\\src\\ohosTest\\ets': {
+      moduleName: 'entry',
+      modulePkgPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry',
+      belongProjectPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin'
+    },
+    'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\src\\ohosTest': {
+      moduleName: 'entry',
+      modulePkgPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry',
+      belongProjectPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin'
+    },
+    'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry': {
+      moduleName: 'entry',
+      modulePkgPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry',
+      belongProjectPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin'
+    },
+    'E:\\PhoneAutoConnectWifi\\CampusNetLogin': {
+      moduleName: 'CampusNetLogin',
+      modulePkgPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin',
+      belongProjectPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin'
+    }
+  },
+  pkgJsonFileHash: 'a0fa5de6076af307711d22af593aec6f44c597dbdee25d8e2c9ea358874c27a5',
+  allModulePaths: [ 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry' ],
+  routerMap: {},
+  obfuscationOptions: undefined,
+  byteCodeHarToDependencyKeys: undefined,
+  compileBlockPkg: [],
+  mockParams: {
+    decorator: '@MockSetup',
+    packageName: '@ohos/hamock',
+    etsSourceRootPath: 'src/main/ets',
+    mockConfigPath: undefined,
+    mockConfigKey2ModuleInfo: {},
+    source2ModuleIdMap: {}
+  },
+  copyCodeResourceEnable: true,
+  copyCodeResourceExcludes: [],
+  copyCodeResourceIncludes: undefined,
+  uiTransformOptimization: false,
+  sdkPath: 'D:/Program Files/Huawei/DevEco Studio/sdk',
+  needPreloadSoFileSet: {},
+  preloadSoFilePath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\preload\\default\\preload.json',
+  useSourceHash: false,
+  localModuleParamMap: {},
+  otherPaths: {
+    'entry/*': [
+      '..\\*',
+      '..\\..\\..\\build\\default\\generated\\profile\\default\\*'
+    ]
+  },
+  collectImportersConfig: undefined
+}
+[2026-07-07T10:54:43.947] [DEBUG] debug-file - Compile arkts with external api path: D:\Program Files\Huawei\DevEco Studio\sdk\default\hms\ets
+[2026-07-07T10:54:43.950] [DEBUG] debug-file - default@CompileArkTS work[0] is submitted.
+[2026-07-07T10:54:43.951] [DEBUG] debug-file - default@CompileArkTS work[0] is pushed to ready queue.
+[2026-07-07T10:54:43.951] [DEBUG] debug-file - A work dispatched to worker[7] failed because unable to get work from ready queue.
+[2026-07-07T10:54:43.951] [DEBUG] debug-file - A work dispatched to worker[6] failed because unable to get work from ready queue.
+[2026-07-07T10:54:43.951] [DEBUG] debug-file - A work dispatched to worker[5] failed because unable to get work from ready queue.
+[2026-07-07T10:54:43.951] [DEBUG] debug-file - Create  resident worker with id: 4.
+[2026-07-07T10:54:43.953] [DEBUG] debug-file - default@CompileArkTS work[0] has been dispatched to worker[4].
+[2026-07-07T10:54:43.953] [DEBUG] debug-file - default@CompileArkTS work[0] is dispatched.
+[2026-07-07T10:54:43.954] [DEBUG] debug-file - CopyResources startTime: 140340678542700
+[2026-07-07T10:54:43.954] [DEBUG] debug-file - default@CompileArkTS work[1] is submitted.
+[2026-07-07T10:54:43.954] [DEBUG] debug-file - default@CompileArkTS work[1] is pushed to ready queue.
+[2026-07-07T10:54:43.954] [DEBUG] debug-file - A work dispatched to worker[7] failed because unable to get work from ready queue.
+[2026-07-07T10:54:43.954] [DEBUG] debug-file - Create  resident worker with id: 6.
+[2026-07-07T10:54:43.955] [DEBUG] debug-file - default@CompileArkTS work[1] has been dispatched to worker[6].
+[2026-07-07T10:54:43.955] [DEBUG] debug-file - default@CompileArkTS work[1] is dispatched.
+[2026-07-07T10:54:43.970] [DEBUG] debug-file - default@CompileArkTS work[2] is submitted.
+[2026-07-07T10:54:43.971] [DEBUG] debug-file - default@CompileArkTS work[2] is pushed to ready queue.
+[2026-07-07T10:54:43.971] [DEBUG] debug-file - A work dispatched to worker[7] failed because unable to get work from ready queue.
+[2026-07-07T10:54:43.971] [DEBUG] debug-file - A work dispatched to worker[6] failed because of worker busy.
+[2026-07-07T10:54:43.971] [DEBUG] debug-file - A work dispatched to worker[5] failed because unable to get work from ready queue.
+[2026-07-07T10:54:43.971] [DEBUG] debug-file - A work dispatched to worker[4] failed because of worker busy.
+[2026-07-07T10:54:43.971] [DEBUG] debug-file - Create  resident worker with id: 3.
+[2026-07-07T10:54:43.973] [DEBUG] debug-file - default@CompileArkTS work[2] has been dispatched to worker[3].
+[2026-07-07T10:54:43.973] [DEBUG] debug-file - default@CompileArkTS work[2] is dispatched.
+[2026-07-07T10:54:43.973] [DEBUG] debug-file - entry : default@CompileArkTS cost memory 3.159393310546875
+[2026-07-07T10:54:43.976] [DEBUG] debug-file - Executing task :entry:default@BuildJS
+[2026-07-07T10:54:43.976] [DEBUG] debug-file - Task 'entry:default@BuildJS' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:54:43.981] [DEBUG] debug-file - entry : default@BuildJS cost memory 0.1613311767578125
+[2026-07-07T10:54:43.982] [DEBUG] debug-file - runTaskFromQueue task cost before running: 9 s 253 ms 
+[2026-07-07T10:54:43.982] [INFO] debug-file - Finished :entry:default@BuildJS... after 6 ms 
+[2026-07-07T10:54:43.985] [DEBUG] debug-file - Executing task :entry:default@CacheNativeLibs
+[2026-07-07T10:54:43.986] [DEBUG] debug-file - Task 'entry:default@CacheNativeLibs' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:54:43.987] [DEBUG] debug-file - entry:default@CacheNativeLibs is not up-to-date, since the output file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\patch\default\base_native_libs.json' does not exist.
+[2026-07-07T10:54:43.988] [DEBUG] debug-file - Incremental task entry:default@CacheNativeLibs pre-execution cost: 2 ms .
+[2026-07-07T10:54:43.988] [DEBUG] debug-file - default@CacheNativeLibs work[3] is submitted.
+[2026-07-07T10:54:43.988] [DEBUG] debug-file - default@CacheNativeLibs work[3] is pushed to ready queue.
+[2026-07-07T10:54:43.988] [DEBUG] debug-file - A work dispatched to worker[7] failed because unable to get work from ready queue.
+[2026-07-07T10:54:43.989] [DEBUG] debug-file - A work dispatched to worker[6] failed because of worker busy.
+[2026-07-07T10:54:43.989] [DEBUG] debug-file - Create  resident worker with id: 5.
+[2026-07-07T10:54:43.990] [DEBUG] debug-file - default@CacheNativeLibs work[3] has been dispatched to worker[5].
+[2026-07-07T10:54:43.991] [DEBUG] debug-file - default@CacheNativeLibs work[3] is dispatched.
+[2026-07-07T10:54:43.991] [DEBUG] debug-file - entry : default@CacheNativeLibs cost memory 0.23613739013671875
+[2026-07-07T10:54:46.194] [DEBUG] debug-file - worker[6] has one work done.
+[2026-07-07T10:54:46.194] [DEBUG] debug-file - CopyResources is end, endTime: 140342919125700
+[2026-07-07T10:54:46.197] [DEBUG] debug-file - default@CompileArkTS work[1] done.
+[2026-07-07T10:54:46.422] [DEBUG] debug-file - A work dispatched to worker[6] failed because unable to get work from ready queue.
+[2026-07-07T10:54:46.466] [DEBUG] debug-file - worker[5] has one work done.
+[2026-07-07T10:54:46.466] [DEBUG] debug-file - default@CacheNativeLibs work[3] done.
+[2026-07-07T10:54:46.466] [DEBUG] debug-file - A work dispatched to worker[5] failed because unable to get work from ready queue.
+[2026-07-07T10:54:46.467] [INFO] debug-file - Finished :entry:default@CacheNativeLibs... after 19 ms 
+[2026-07-07T10:55:01.813] [DEBUG] debug-file - Ark compile task finished.finished time is 140358536951600
+[2026-07-07T10:55:01.816] [DEBUG] debug-file - worker[3] has one work done.
+[2026-07-07T10:55:01.823] [DEBUG] debug-file - default@CompileArkTS work[2] done.
+[2026-07-07T10:55:01.924] [DEBUG] debug-file - A work dispatched to worker[3] failed because unable to get work from ready queue.
+[2026-07-07T10:55:07.195] [WARN] debug-file - [33mWARN: [33m[33mArkTS:WARN File: E:/PhoneAutoConnectWifi/CampusNetLogin/entry/src/main/ets/service/LoginService.ets:416:13
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: E:/PhoneAutoConnectWifi/CampusNetLogin/entry/src/main/ets/service/LoginService.ets:417:13
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: E:/PhoneAutoConnectWifi/CampusNetLogin/entry/src/main/ets/service/LoginService.ets:418:13
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: E:/PhoneAutoConnectWifi/CampusNetLogin/entry/src/main/ets/service/LoginService.ets:430:13
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: E:/PhoneAutoConnectWifi/CampusNetLogin/entry/src/main/ets/service/LoginService.ets:440:39
+ 'decode' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: E:/PhoneAutoConnectWifi/CampusNetLogin/entry/src/main/ets/pages/Index.ets:395:22
+ 'showToast' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: E:/PhoneAutoConnectWifi/CampusNetLogin/entry/src/main/ets/pages/Index.ets:477:7
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: E:/PhoneAutoConnectWifi/CampusNetLogin/entry/src/main/ets/pages/Index.ets:477:20
+ 'showToast' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: E:/PhoneAutoConnectWifi/CampusNetLogin/entry/src/main/ets/pages/Index.ets:916:13
+ The system capacity of this api 'backgroundTaskManager' is not supported on all devices
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: E:/PhoneAutoConnectWifi/CampusNetLogin/entry/src/main/ets/pages/Index.ets:932:7
+ The system capacity of this api 'backgroundTaskManager' is not supported on all devices
+[39m[39m
+
+[2026-07-07T10:55:07.196] [DEBUG] debug-file - Ark compile task finished.finished time is 140363920685700
+[2026-07-07T10:55:07.197] [DEBUG] debug-file - worker[4] has one work done.
+[2026-07-07T10:55:07.199] [DEBUG] debug-file - default@CompileArkTS work[0] done.
+[2026-07-07T10:55:07.203] [INFO] debug-file - Finished :entry:default@CompileArkTS... after 18 s 19 ms 
+[2026-07-07T10:55:07.204] [DEBUG] debug-file - Executing task :entry:default@GeneratePkgModuleJson
+[2026-07-07T10:55:07.205] [DEBUG] debug-file - File: 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\preload\default\preload.json' from 'preloadSoJsonPath' is not exists, just ignore.
+[2026-07-07T10:55:07.206] [DEBUG] debug-file - Error occurs while handling @Input 'shouldDeduplicateHar': The "data" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received undefined
+[2026-07-07T10:55:07.206] [DEBUG] debug-file - Task 'entry:default@GeneratePkgModuleJson' cost while wrapping incremental declarations: 2 ms 
+[2026-07-07T10:55:07.207] [DEBUG] debug-file - entry:default@GeneratePkgModuleJson is not up-to-date, since the input file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\module.json' has been changed.
+[2026-07-07T10:55:07.207] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgModuleJson pre-execution cost: 1 ms .
+[2026-07-07T10:55:07.212] [DEBUG] debug-file - entry : default@GeneratePkgModuleJson cost memory 0.22531890869140625
+[2026-07-07T10:55:07.212] [DEBUG] debug-file - runTaskFromQueue task cost before running: 32 s 484 ms 
+[2026-07-07T10:55:07.213] [INFO] debug-file - Finished :entry:default@GeneratePkgModuleJson... after 8 ms 
+[2026-07-07T10:55:07.215] [DEBUG] debug-file - Executing task :entry:default@ProcessCompiledResources
+[2026-07-07T10:55:07.215] [DEBUG] debug-file - File: 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\preload\default\preload.json' from 'preloadSoJsonPath' is not exists, just ignore.
+[2026-07-07T10:55:07.215] [DEBUG] debug-file - Task 'entry:default@ProcessCompiledResources' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:55:07.216] [DEBUG] debug-file - entry : default@ProcessCompiledResources cost memory 0.06337738037109375
+[2026-07-07T10:55:07.216] [DEBUG] debug-file - runTaskFromQueue task cost before running: 32 s 487 ms 
+[2026-07-07T10:55:07.217] [INFO] debug-file - Finished :entry:default@ProcessCompiledResources... after 2 ms 
+[2026-07-07T10:55:07.221] [DEBUG] debug-file - Executing task :entry:default@PackageHap
+[2026-07-07T10:55:07.229] [DEBUG] debug-file - entry:default@PackageHap is not up-to-date, since the input file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\module.json' has been changed.
+[2026-07-07T10:55:07.230] [DEBUG] debug-file - Incremental task entry:default@PackageHap pre-execution cost: 5 ms .
+[2026-07-07T10:55:07.232] [DEBUG] debug-file - Use tool [D:\Program Files\Huawei\DevEco Studio\sdk\default\openharmony\toolchains\lib\app_packing_tool.jar]
+ [
+  'java',
+  '-Dfile.encoding=GBK',
+  '-jar',
+  'D:\\Program Files\\Huawei\\DevEco Studio\\sdk\\default\\openharmony\\toolchains\\lib\\app_packing_tool.jar',
+  '--mode',
+  'hap',
+  '--force',
+  'true',
+  '--lib-path',
+  'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\stripped_native_libs\\default',
+  '--json-path',
+  'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\package\\default\\module.json',
+  '--resources-path',
+  'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\res\\default\\resources',
+  '--index-path',
+  'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\res\\default\\resources.index',
+  '--pack-info-path',
+  'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\outputs\\default\\pack.info',
+  '--out-path',
+  'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\outputs\\default\\entry-default-unsigned.hap',
+  '--ets-path',
+  'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\loader_out\\default\\ets',
+  '--pkg-context-path',
+  'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\loader\\default\\pkgContextInfo.json'
+]
+[2026-07-07T10:55:07.305] [DEBUG] debug-file - A work dispatched to worker[4] failed because unable to get work from ready queue.
+[2026-07-07T10:55:07.990] [DEBUG] debug-file - java daemon socket received message:{"code":0,"message":"pack success"}
+[2026-07-07T10:55:08.002] [DEBUG] debug-file - entry : default@PackageHap cost memory -0.1177978515625
+[2026-07-07T10:55:08.003] [DEBUG] debug-file - runTaskFromQueue task cost before running: 33 s 274 ms 
+[2026-07-07T10:55:08.004] [INFO] debug-file - Finished :entry:default@PackageHap... after 782 ms 
+[2026-07-07T10:55:08.008] [DEBUG] debug-file - Executing task :entry:default@PackingCheck
+[2026-07-07T10:55:08.025] [DEBUG] debug-file - entry : default@PackingCheck cost memory -0.280548095703125
+[2026-07-07T10:55:08.025] [DEBUG] debug-file - runTaskFromQueue task cost before running: 33 s 296 ms 
+[2026-07-07T10:55:08.026] [INFO] debug-file - Finished :entry:default@PackingCheck... after 17 ms 
+[2026-07-07T10:55:08.028] [DEBUG] debug-file - Executing task :entry:default@SignHap
+[2026-07-07T10:55:08.035] [DEBUG] debug-file - entry:default@SignHap is not up-to-date, since the input file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\outputs\default\entry-default-unsigned.hap' has been changed.
+[2026-07-07T10:55:08.035] [DEBUG] debug-file - Incremental task entry:default@SignHap pre-execution cost: 5 ms .
+[2026-07-07T10:55:08.092] [DEBUG] debug-file - java daemon socket close code:1000 reason:close by user
+[2026-07-07T10:55:09.431] [DEBUG] debug-file - java daemon socket received message:{"code":0,"message":"verify profile success"}
+[2026-07-07T10:55:09.439] [DEBUG] debug-file - java daemon socket close code:1000 reason:close by user
+[2026-07-07T10:55:10.211] [DEBUG] debug-file - java daemon socket received message:{"code":0,"message":"sign app success"}
+[2026-07-07T10:55:10.212] [DEBUG] debug-file - entry : default@SignHap cost memory 0.1917572021484375
+[2026-07-07T10:55:10.213] [DEBUG] debug-file - runTaskFromQueue task cost before running: 35 s 484 ms 
+[2026-07-07T10:55:10.214] [INFO] debug-file - Finished :entry:default@SignHap... after 2 s 185 ms 
+[2026-07-07T10:55:10.217] [DEBUG] debug-file - Executing task :entry:default@CollectDebugSymbol
+[2026-07-07T10:55:10.219] [DEBUG] debug-file - entry : default@CollectDebugSymbol cost memory 0.08837890625
+[2026-07-07T10:55:10.219] [DEBUG] debug-file - runTaskFromQueue task cost before running: 35 s 490 ms 
+[2026-07-07T10:55:10.220] [INFO] debug-file - Finished :entry:default@CollectDebugSymbol... after 3 ms 
+[2026-07-07T10:55:10.220] [DEBUG] debug-file - Executing task :entry:assembleHap
+[2026-07-07T10:55:10.221] [DEBUG] debug-file - entry : assembleHap cost memory 0.01435089111328125
+[2026-07-07T10:55:10.221] [DEBUG] debug-file - runTaskFromQueue task cost before running: 35 s 492 ms 
+[2026-07-07T10:55:10.221] [INFO] debug-file - Finished :entry:assembleHap... after 1 ms 
+[2026-07-07T10:55:10.236] [INFO] debug-file - BUILD SUCCESSFUL in 35 s 507 ms 
+[2026-07-07T10:55:10.238] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\PhoneAutoConnectWifi\CampusNetLogin\AppScope\app.json5 cache by regenerate.
+[2026-07-07T10:55:10.239] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\main\module.json5 cache by regenerate.
+[2026-07-07T10:55:10.239] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\main\resources\base\profile\form_config.json cache by regenerate.
+[2026-07-07T10:55:10.240] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\PhoneAutoConnectWifi\CampusNetLogin\build-profile.json5 cache by regenerate.
+[2026-07-07T10:55:10.240] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build-profile.json5 cache by regenerate.
+[2026-07-07T10:55:10.241] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\main\resources\base\profile\main_pages.json cache by regenerate.
+[2026-07-07T10:55:10.241] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\PhoneAutoConnectWifi\CampusNetLogin\hvigor\hvigor-config.json5 cache by regenerate.
+[2026-07-07T10:55:10.242] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\oh-package.json5 cache by regenerate.
+[2026-07-07T10:55:10.242] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\PhoneAutoConnectWifi\CampusNetLogin\oh-package.json5 cache by regenerate.
+[2026-07-07T10:55:10.243] [DEBUG] debug-file - Incremental task entry:default@PreBuild post-execution cost:6 ms .
+[2026-07-07T10:55:10.243] [DEBUG] debug-file - Update task entry:default@CreateModuleInfo output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\generated\profile\default\ModuleInfo.ts cache.
+[2026-07-07T10:55:10.244] [DEBUG] debug-file - Incremental task entry:default@CreateModuleInfo post-execution cost:1 ms .
+[2026-07-07T10:55:10.244] [DEBUG] debug-file - Update task entry:default@GenerateMetadata input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\main\module.json5 cache by regenerate.
+[2026-07-07T10:55:10.246] [DEBUG] debug-file - Update task entry:default@GenerateMetadata output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\hap_metadata\default\output_metadata.json cache.
+[2026-07-07T10:55:10.246] [DEBUG] debug-file - Incremental task entry:default@GenerateMetadata post-execution cost:3 ms .
+[2026-07-07T10:55:10.246] [DEBUG] debug-file - Update task entry:default@MergeProfile input file:E:\PhoneAutoConnectWifi\CampusNetLogin\AppScope\app.json5 cache by regenerate.
+[2026-07-07T10:55:10.247] [DEBUG] debug-file - Update task entry:default@MergeProfile input file:E:\PhoneAutoConnectWifi\CampusNetLogin\build-profile.json5 cache by regenerate.
+[2026-07-07T10:55:10.248] [DEBUG] debug-file - Update task entry:default@MergeProfile input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\main\module.json5 cache by regenerate.
+[2026-07-07T10:55:10.249] [DEBUG] debug-file - Update task entry:default@MergeProfile output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\merge_profile\default\module.json cache.
+[2026-07-07T10:55:10.250] [DEBUG] debug-file - Incremental task entry:default@MergeProfile post-execution cost:4 ms .
+[2026-07-07T10:55:10.250] [DEBUG] debug-file - Update task entry:default@CreateBuildProfile input file:E:\PhoneAutoConnectWifi\CampusNetLogin\AppScope\app.json5 cache by regenerate.
+[2026-07-07T10:55:10.251] [DEBUG] debug-file - Update task entry:default@CreateBuildProfile input file:E:\PhoneAutoConnectWifi\CampusNetLogin\build-profile.json5 cache by regenerate.
+[2026-07-07T10:55:10.251] [DEBUG] debug-file - Update task entry:default@CreateBuildProfile output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\generated\profile\default\BuildProfile.ets cache.
+[2026-07-07T10:55:10.252] [DEBUG] debug-file - Incremental task entry:default@CreateBuildProfile post-execution cost:2 ms .
+[2026-07-07T10:55:10.252] [DEBUG] debug-file - Update task entry:default@GeneratePkgContextInfo output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache.
+[2026-07-07T10:55:10.253] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgContextInfo post-execution cost:1 ms .
+[2026-07-07T10:55:10.253] [DEBUG] debug-file - Update task entry:default@ProcessIntegratedHsp output file:E:\PhoneAutoConnectWifi\CampusNetLogin\build\cache\default\integrated_hsp\integratedHspCache.json cache.
+[2026-07-07T10:55:10.253] [DEBUG] debug-file - Incremental task entry:default@ProcessIntegratedHsp post-execution cost:1 ms .
+[2026-07-07T10:55:10.254] [DEBUG] debug-file - Update task entry:default@MakePackInfo input file:E:\PhoneAutoConnectWifi\CampusNetLogin\AppScope\app.json5 cache by regenerate.
+[2026-07-07T10:55:10.255] [DEBUG] debug-file - Update task entry:default@MakePackInfo input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\main\module.json5 cache by regenerate.
+[2026-07-07T10:55:10.256] [DEBUG] debug-file - Update task entry:default@MakePackInfo input file:E:\PhoneAutoConnectWifi\CampusNetLogin\build-profile.json5 cache by regenerate.
+[2026-07-07T10:55:10.256] [DEBUG] debug-file - Update task entry:default@MakePackInfo output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\outputs\default\pack.info cache.
+[2026-07-07T10:55:10.257] [DEBUG] debug-file - Incremental task entry:default@MakePackInfo post-execution cost:4 ms .
+[2026-07-07T10:55:10.257] [DEBUG] debug-file - Update task entry:default@SyscapTransform input file:D:\Program Files\Huawei\DevEco Studio\sdk\default\openharmony\toolchains\syscap_tool.exe cache by regenerate.
+[2026-07-07T10:55:10.258] [DEBUG] debug-file - Update task entry:default@SyscapTransform input file:D:\Program Files\Huawei\DevEco Studio\sdk\default\openharmony\ets\api\device-define cache by regenerate.
+[2026-07-07T10:55:10.269] [DEBUG] debug-file - Update task entry:default@SyscapTransform output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\syscap\default\rpcid.sc cache.
+[2026-07-07T10:55:10.269] [DEBUG] debug-file - Incremental task entry:default@SyscapTransform post-execution cost:13 ms .
+[2026-07-07T10:55:10.270] [DEBUG] debug-file - Update task entry:default@ProcessProfile input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\merge_profile\default\module.json cache from map.
+[2026-07-07T10:55:10.270] [DEBUG] debug-file - Update task entry:default@ProcessProfile output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\process_profile\default\module.json cache.
+[2026-07-07T10:55:10.270] [DEBUG] debug-file - Incremental task entry:default@ProcessProfile post-execution cost:1 ms .
+[2026-07-07T10:55:10.271] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\oh-package.json5 cache by regenerate.
+[2026-07-07T10:55:10.272] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\oh-package.json5 cache by regenerate.
+[2026-07-07T10:55:10.272] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\main\module.json5 cache by regenerate.
+[2026-07-07T10:55:10.273] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache from map.
+[2026-07-07T10:55:10.273] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\router_map\default\temp-router-map.json cache.
+[2026-07-07T10:55:10.273] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\router_map\default\loader-router-map.json cache.
+[2026-07-07T10:55:10.274] [DEBUG] debug-file - Incremental task entry:default@ProcessRouterMap post-execution cost:4 ms .
+[2026-07-07T10:55:10.275] [DEBUG] debug-file - Update task entry:default@ProcessShareConfig input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\oh-package.json5 cache by regenerate.
+[2026-07-07T10:55:10.276] [DEBUG] debug-file - Update task entry:default@ProcessShareConfig input file:E:\PhoneAutoConnectWifi\CampusNetLogin\oh-package.json5 cache by regenerate.
+[2026-07-07T10:55:10.276] [DEBUG] debug-file - Update task entry:default@ProcessShareConfig input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\main\module.json5 cache by regenerate.
+[2026-07-07T10:55:10.276] [DEBUG] debug-file - Update task entry:default@ProcessShareConfig input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache from map.
+[2026-07-07T10:55:10.277] [DEBUG] debug-file - Update task entry:default@ProcessShareConfig output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\share_config\default\temp-share-config.json cache.
+[2026-07-07T10:55:10.277] [DEBUG] debug-file - Incremental task entry:default@ProcessShareConfig post-execution cost:3 ms .
+[2026-07-07T10:55:10.278] [DEBUG] debug-file - Update task entry:default@ProcessStartupConfig input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache from map.
+[2026-07-07T10:55:10.279] [DEBUG] debug-file - Update task entry:default@ProcessStartupConfig output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\startup\default\startup_config.json cache.
+[2026-07-07T10:55:10.280] [DEBUG] debug-file - Incremental task entry:default@ProcessStartupConfig post-execution cost:3 ms .
+[2026-07-07T10:55:10.281] [DEBUG] debug-file - Update task entry:default@ProcessResource output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\resConfig.json cache.
+[2026-07-07T10:55:10.281] [DEBUG] debug-file - Update task entry:default@ProcessResource output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\opt-compression.json cache.
+[2026-07-07T10:55:10.285] [DEBUG] debug-file - Incremental task entry:default@ProcessResource post-execution cost:5 ms .
+[2026-07-07T10:55:10.287] [DEBUG] debug-file - Update task entry:default@GenerateLoaderJson input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache from map.
+[2026-07-07T10:55:10.287] [DEBUG] debug-file - Update task entry:default@GenerateLoaderJson input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\router_map\default\temp-router-map.json cache by regenerate.
+[2026-07-07T10:55:10.288] [DEBUG] debug-file - Update task entry:default@GenerateLoaderJson output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default\loader.json cache.
+[2026-07-07T10:55:10.288] [DEBUG] debug-file - Update task entry:default@GenerateLoaderJson output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default\widget_loader.json cache.
+[2026-07-07T10:55:10.290] [DEBUG] debug-file - Incremental task entry:default@GenerateLoaderJson post-execution cost:5 ms .
+[2026-07-07T10:55:10.290] [DEBUG] debug-file - Update task entry:default@ProcessLibs input file:E:\PhoneAutoConnectWifi\CampusNetLogin\build-profile.json5 cache by regenerate.
+[2026-07-07T10:55:10.291] [DEBUG] debug-file - Update task entry:default@ProcessLibs input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build-profile.json5 cache by regenerate.
+[2026-07-07T10:55:10.292] [DEBUG] debug-file - Update task entry:default@ProcessLibs output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\libs\default cache.
+[2026-07-07T10:55:10.292] [DEBUG] debug-file - Incremental task entry:default@ProcessLibs post-execution cost:3 ms .
+[2026-07-07T10:55:10.296] [DEBUG] debug-file - Update task entry:default@CompileResource input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\main\resources cache by regenerate.
+[2026-07-07T10:55:10.307] [DEBUG] debug-file - Update task entry:default@CompileResource input file:E:\PhoneAutoConnectWifi\CampusNetLogin\AppScope\resources cache by regenerate.
+[2026-07-07T10:55:10.309] [DEBUG] debug-file - Update task entry:default@CompileResource input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\process_profile\default\module.json cache from map.
+[2026-07-07T10:55:10.309] [DEBUG] debug-file - Update task entry:default@CompileResource input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\resConfig.json cache by regenerate.
+[2026-07-07T10:55:10.312] [DEBUG] debug-file - Update task entry:default@CompileResource output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default cache.
+[2026-07-07T10:55:10.320] [DEBUG] debug-file - Update task entry:default@CompileResource output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\generated\r\default\ResourceTable.h cache.
+[2026-07-07T10:55:10.320] [DEBUG] debug-file - Update task entry:default@CompileResource output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\generated\r\default cache.
+[2026-07-07T10:55:10.321] [DEBUG] debug-file - Incremental task entry:default@CompileResource post-execution cost:30 ms .
+[2026-07-07T10:55:10.321] [DEBUG] debug-file - Update task entry:default@DoNativeStrip input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\libs\default cache by regenerate.
+[2026-07-07T10:55:10.322] [DEBUG] debug-file - Update task entry:default@DoNativeStrip output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\stripped_native_libs\default cache.
+[2026-07-07T10:55:10.322] [DEBUG] debug-file - Incremental task entry:default@DoNativeStrip post-execution cost:2 ms .
+[2026-07-07T10:55:10.329] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default cache from map.
+[2026-07-07T10:55:10.330] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\ResourceTable.txt cache by regenerate.
+[2026-07-07T10:55:10.330] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\ark_module.json cache by regenerate.
+[2026-07-07T10:55:10.333] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\resources\base\profile cache by regenerate.
+[2026-07-07T10:55:10.334] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\main\ets cache by regenerate.
+[2026-07-07T10:55:10.339] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2026-07-07T10:55:10.339] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\main\resources\base\profile\form_config.json cache by regenerate.
+[2026-07-07T10:55:10.340] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\generated\profile\default\BuildProfile.ets cache by regenerate.
+[2026-07-07T10:55:10.342] [DEBUG] debug-file - Update task entry:default@CompileArkTS output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader_out\default\ets cache.
+[2026-07-07T10:55:10.346] [DEBUG] debug-file - Incremental task entry:default@CompileArkTS post-execution cost:24 ms .
+[2026-07-07T10:55:10.349] [DEBUG] debug-file - Update task entry:default@BuildJS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default cache by regenerate.
+[2026-07-07T10:55:10.350] [DEBUG] debug-file - Update task entry:default@BuildJS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\ResourceTable.txt cache by regenerate.
+[2026-07-07T10:55:10.351] [DEBUG] debug-file - Update task entry:default@BuildJS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\ark_module.json cache by regenerate.
+[2026-07-07T10:55:10.351] [DEBUG] debug-file - Update task entry:default@BuildJS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\resources\base\profile cache by regenerate.
+[2026-07-07T10:55:10.352] [DEBUG] debug-file - Update task entry:default@BuildJS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2026-07-07T10:55:10.353] [DEBUG] debug-file - Update task entry:default@BuildJS output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader_out\default\js cache.
+[2026-07-07T10:55:10.353] [DEBUG] debug-file - Incremental task entry:default@BuildJS post-execution cost:7 ms .
+[2026-07-07T10:55:10.353] [DEBUG] debug-file - Update task entry:default@CacheNativeLibs input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\stripped_native_libs\default cache by regenerate.
+[2026-07-07T10:55:10.354] [DEBUG] debug-file - Update task entry:default@CacheNativeLibs input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\libs\default cache by regenerate.
+[2026-07-07T10:55:10.354] [DEBUG] debug-file - Update task entry:default@CacheNativeLibs output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\patch\default\base_native_libs.json cache.
+[2026-07-07T10:55:10.355] [DEBUG] debug-file - Incremental task entry:default@CacheNativeLibs post-execution cost:2 ms .
+[2026-07-07T10:55:10.355] [DEBUG] debug-file - Update task entry:default@GeneratePkgModuleJson input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\module.json cache from map.
+[2026-07-07T10:55:10.355] [DEBUG] debug-file - Update task entry:default@GeneratePkgModuleJson output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\package\default\module.json cache.
+[2026-07-07T10:55:10.356] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgModuleJson post-execution cost:1 ms .
+[2026-07-07T10:55:10.357] [DEBUG] debug-file - Incremental task entry:default@ProcessCompiledResources post-execution cost:1 ms .
+[2026-07-07T10:55:10.359] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\stripped_native_libs\default cache by regenerate.
+[2026-07-07T10:55:10.359] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\module.json cache from map.
+[2026-07-07T10:55:10.359] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\resources cache by regenerate.
+[2026-07-07T10:55:10.363] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\resources.index cache by regenerate.
+[2026-07-07T10:55:10.364] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\outputs\default\pack.info cache by regenerate.
+[2026-07-07T10:55:10.366] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader_out\default\ets cache by regenerate.
+[2026-07-07T10:55:10.372] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2026-07-07T10:55:10.373] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader_out\default\ets\sourceMaps.map cache by regenerate.
+[2026-07-07T10:55:10.374] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\generated\profile\default\BuildProfile.ets cache by regenerate.
+[2026-07-07T10:55:10.375] [DEBUG] debug-file - Update task entry:default@PackageHap output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\outputs\default\entry-default-unsigned.hap cache.
+[2026-07-07T10:55:10.376] [DEBUG] debug-file - Update task entry:default@PackageHap output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\source_map\default\sourceMaps.map cache.
+[2026-07-07T10:55:10.376] [DEBUG] debug-file - Update task entry:default@PackageHap output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\outputs\default\mapping\sourceMaps.map cache.
+[2026-07-07T10:55:10.377] [DEBUG] debug-file - Incremental task entry:default@PackageHap post-execution cost:20 ms .
+[2026-07-07T10:55:10.378] [DEBUG] debug-file - Update task entry:default@SignHap input file:C:\Users\15294\.ohos\config\default_CampusNetLogin_l4_aH1OFwbfW0zDLs66wnZqTs8cLg-ZcgDTjcg79mj8=.cer cache by regenerate.
+[2026-07-07T10:55:10.379] [DEBUG] debug-file - Update task entry:default@SignHap input file:C:\Users\15294\.ohos\config\default_CampusNetLogin_l4_aH1OFwbfW0zDLs66wnZqTs8cLg-ZcgDTjcg79mj8=.p7b cache by regenerate.
+[2026-07-07T10:55:10.379] [DEBUG] debug-file - Update task entry:default@SignHap input file:C:\Users\15294\.ohos\config\default_CampusNetLogin_l4_aH1OFwbfW0zDLs66wnZqTs8cLg-ZcgDTjcg79mj8=.p12 cache by regenerate.
+[2026-07-07T10:55:10.380] [DEBUG] debug-file - Update task entry:default@SignHap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\outputs\default\entry-default-unsigned.hap cache from map.
+[2026-07-07T10:55:10.380] [DEBUG] debug-file - Update task entry:default@SignHap output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\outputs\default\entry-default-signed.hap cache.
+[2026-07-07T10:55:10.381] [DEBUG] debug-file - Incremental task entry:default@SignHap post-execution cost:5 ms .
+[2026-07-07T10:55:10.382] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader_out\default\ets\sourceMaps.map cache by regenerate.
+[2026-07-07T10:55:10.383] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\libs\default cache by regenerate.
+[2026-07-07T10:55:10.383] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\outputs\default\symbol cache.
+[2026-07-07T10:55:10.384] [DEBUG] debug-file - Incremental task entry:default@CollectDebugSymbol post-execution cost:3 ms .
+[2026-07-07T10:55:10.473] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-07T10:55:10.474] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-07T10:55:10.491] [DEBUG] debug-file - Cleanup worker 0.
+[2026-07-07T10:55:10.492] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2026-07-07T10:55:10.492] [DEBUG] debug-file - Current idle worker size: 5.
+[2026-07-07T10:55:10.492] [DEBUG] debug-file - Current resident worker size: 6.
+[2026-07-07T10:55:10.492] [DEBUG] debug-file - Cleanup worker 1.
+[2026-07-07T10:55:10.493] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2026-07-07T10:55:10.493] [DEBUG] debug-file - Current idle worker size: 4.
+[2026-07-07T10:55:10.494] [DEBUG] debug-file - Current resident worker size: 6.
+[2026-07-07T10:55:10.494] [DEBUG] debug-file - Cleanup worker 6.
+[2026-07-07T10:55:10.495] [DEBUG] debug-file - Worker 6 has been cleaned up.
+[2026-07-07T10:55:10.495] [DEBUG] debug-file - Current idle worker size: 3.
+[2026-07-07T10:55:10.495] [DEBUG] debug-file - Current resident worker size: 6.
+[2026-07-07T10:55:10.496] [DEBUG] debug-file - Cleanup worker 5.
+[2026-07-07T10:55:10.496] [DEBUG] debug-file - Worker 5 has been cleaned up.
+[2026-07-07T10:55:10.496] [DEBUG] debug-file - Current idle worker size: 2.
+[2026-07-07T10:55:10.497] [DEBUG] debug-file - Current resident worker size: 6.
+[2026-07-07T10:55:10.501] [DEBUG] debug-file - hvigor build process will be closed.
+[2026-07-07T10:55:10.502] [DEBUG] debug-file - java daemon socket close code:1000 reason:close by user
+[2026-07-07T10:55:10.503] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-07T10:55:10.503] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-07T10:55:10.517] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-07-07T10:55:10.518] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-07-07T10:55:10.519] [DEBUG] debug-file - worker[5] exits with exit code 1.
+[2026-07-07T10:55:10.520] [DEBUG] debug-file - worker[6] exits with exit code 1.
+[2026-07-07T10:55:21.046] [DEBUG] debug-file - session manager: set active socket. socketId=lXCdFCBC1M-aYfsPAAAD
+[2026-07-07T10:55:21.061] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-07T10:55:21.067] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-07-07T10:55:21.073] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-07-07T10:55:21.080] [DEBUG] debug-file - Cache service initialization finished in 7 ms 
+[2026-07-07T10:55:21.082] [DEBUG] debug-file - hvigorfile, resolving E:\PhoneAutoConnectWifi\CampusNetLogin\hvigorfile.ts
+[2026-07-07T10:55:21.094] [DEBUG] debug-file - hvigorfile, require result:  {}
+[2026-07-07T10:55:21.094] [DEBUG] debug-file - hvigorfile, binding system plugins {}
+[2026-07-07T10:55:21.095] [DEBUG] debug-file - Starting plugin build process
+[2026-07-07T10:55:21.095] [DEBUG] debug-file - App plugin prepare start...
+[2026-07-07T10:55:21.095] [DEBUG] debug-file - App plugin prepare end...
+[2026-07-07T10:55:21.095] [DEBUG] debug-file - App plugin creating...
+[2026-07-07T10:55:21.106] [DEBUG] debug-file - App plugin register hook start...
+[2026-07-07T10:55:21.106] [DEBUG] debug-file - App plugin register hook end...
+[2026-07-07T10:55:21.106] [DEBUG] debug-file - Plugin build process completed
+[2026-07-07T10:55:21.107] [DEBUG] debug-file - Start initialize project's product build option map with build mode debug.
+[2026-07-07T10:55:21.107] [DEBUG] debug-file - Picking option from product 'default' with build mode 'debug'.
+[2026-07-07T10:55:21.107] [DEBUG] debug-file - Product 'default' build option initialized
+[2026-07-07T10:55:21.107] [DEBUG] debug-file - End initialize project's product build option map with build mode 'debug'.
+[2026-07-07T10:55:21.108] [DEBUG] debug-file - Obtain build option for product 'default'in this build.
+[2026-07-07T10:55:21.110] [DEBUG] debug-file - not found resModel json file in : E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\ohosTest\module.json5
+[2026-07-07T10:55:21.112] [DEBUG] debug-file - E:\PhoneAutoConnectWifi\CampusNetLogin\build\cache\default\remote_hsp\remoteHspCache.json not exists.
+[2026-07-07T10:55:21.121] [DEBUG] debug-file - Start recording SDK configuration permission data.
+[2026-07-07T10:55:21.174] [DEBUG] debug-file - Sdk init in 61 ms 
+[2026-07-07T10:55:21.181] [DEBUG] debug-file - Project task initialization takes 7 ms 
+[2026-07-07T10:55:21.181] [DEBUG] debug-file - hvigorfile, resolve finished E:\PhoneAutoConnectWifi\CampusNetLogin\hvigorfile.ts
+[2026-07-07T10:55:21.182] [DEBUG] debug-file - hvigorfile, resolving E:\PhoneAutoConnectWifi\CampusNetLogin\entry\hvigorfile.ts
+[2026-07-07T10:55:21.188] [DEBUG] debug-file - hvigorfile, require result:  {}
+[2026-07-07T10:55:21.188] [DEBUG] debug-file - hvigorfile, binding system plugins {}
+[2026-07-07T10:55:21.188] [DEBUG] debug-file - Starting plugin build process
+[2026-07-07T10:55:21.188] [DEBUG] debug-file - Hap plugin creating...
+[2026-07-07T10:55:21.190] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\hooks\cangjie-register.js
+- D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\strategy\stage-init-strategy.js
+- D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\builder\abstract-plugin-builder.js
+- D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\builder\app-plugin-builder.js
+- D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js
+- D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\index.js
+- E:\PhoneAutoConnectWifi\CampusNetLogin\hvigorfile.ts
+- D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js
+- D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\boot\index.js
+- D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\daemon\cluster\worker-process-lifecycle.js
+- D:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\daemon\process\daemon-process-boot-script.js
+[2026-07-07T10:55:21.201] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2026-07-07T10:55:21.201] [DEBUG] debug-file - Target 'default' config initialized
+[2026-07-07T10:55:21.202] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-07-07T10:55:21.202] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
+[2026-07-07T10:55:21.202] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
+[2026-07-07T10:55:21.202] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2026-07-07T10:55:21.203] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=release
+[2026-07-07T10:55:21.203] [DEBUG] debug-file - Target 'default' config initialized
+[2026-07-07T10:55:21.203] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-07-07T10:55:21.204] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
+[2026-07-07T10:55:21.204] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
+[2026-07-07T10:55:21.204] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2026-07-07T10:55:21.204] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2026-07-07T10:55:21.204] [DEBUG] debug-file - Target 'default' config initialized
+[2026-07-07T10:55:21.205] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-07-07T10:55:21.205] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
+[2026-07-07T10:55:21.205] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
+[2026-07-07T10:55:21.205] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2026-07-07T10:55:21.205] [DEBUG] debug-file - Obtain build option for module 'entry' target 'default'in this build.
+[2026-07-07T10:55:21.208] [DEBUG] debug-file - Module entry task initialization takes 1 ms 
+[2026-07-07T10:55:21.208] [DEBUG] debug-file - Hap plugin register hook start...
+[2026-07-07T10:55:21.208] [DEBUG] debug-file - Hap plugin register hook end...
+[2026-07-07T10:55:21.208] [DEBUG] debug-file - Plugin build process completed
+[2026-07-07T10:55:21.208] [DEBUG] debug-file - hvigorfile, resolve finished E:\PhoneAutoConnectWifi\CampusNetLogin\entry\hvigorfile.ts
+[2026-07-07T10:55:21.255] [DEBUG] debug-file - hvigorfile, resolve hvigorfile dependencies in 46 ms 
+[2026-07-07T10:55:21.255] [DEBUG] debug-file - project has submodules:entry
+[2026-07-07T10:55:21.258] [DEBUG] debug-file - start to load updatedOhPackageInfo to the disk
+[2026-07-07T10:55:21.266] [DEBUG] debug-file - load to the disk finished
+[2026-07-07T10:55:21.267] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-07-07T10:55:21.270] [DEBUG] debug-file - Module CampusNetLogin Collected Dependency: 
+[2026-07-07T10:55:21.270] [DEBUG] debug-file - Module CampusNetLogin's total dependency: 0
+[2026-07-07T10:55:21.271] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-07-07T10:55:21.274] [DEBUG] debug-file - Module entry Collected Dependency: 
+[2026-07-07T10:55:21.274] [DEBUG] debug-file - Module entry's total dependency: 0
+[2026-07-07T10:55:21.277] [DEBUG] debug-file - Configuration phase cost:197 ms 
+[2026-07-07T10:55:21.278] [DEBUG] debug-file - Configuration task cost before running: 212 ms 
+[2026-07-07T10:55:21.284] [DEBUG] debug-file - Executing task :entry:default@PreBuild
+[2026-07-07T10:55:21.285] [DEBUG] debug-file - Task 'entry:default@PreBuild' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:55:21.298] [DEBUG] debug-file - entry:default@PreBuild is not up-to-date, since the task snapshots are different.
+[2026-07-07T10:55:21.299] [DEBUG] debug-file - Incremental task entry:default@PreBuild pre-execution cost: 10 ms .
+[2026-07-07T10:55:21.309] [DEBUG] debug-file - current product is not Atomic service.
+[2026-07-07T10:55:21.310] [DEBUG] debug-file - Use tool [win32: JAVA_HOME, CLASSPATH]
+ [
+  { JAVA_HOME: 'D:\\Program Files\\Huawei\\DevEco Studio\\jbr' },
+  { CLASSPATH: undefined }
+]
+[2026-07-07T10:55:21.310] [DEBUG] debug-file - Use tool [win32: NODE_HOME]
+ [
+  {
+    NODE_HOME: 'D:\\Program Files\\Huawei\\DevEco Studio\\tools\\node'
+  }
+]
+[2026-07-07T10:55:21.311] [DEBUG] debug-file - entry : default@PreBuild cost memory 0.8641586303710938
+[2026-07-07T10:55:21.311] [DEBUG] debug-file - runTaskFromQueue task cost before running: 244 ms 
+[2026-07-07T10:55:21.314] [INFO] debug-file - Finished :entry:default@PreBuild... after 27 ms 
+[2026-07-07T10:55:21.315] [DEBUG] debug-file - Executing task :entry:default@CreateModuleInfo
+[2026-07-07T10:55:21.315] [DEBUG] debug-file - Task 'entry:default@CreateModuleInfo' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:55:21.316] [DEBUG] debug-file - entry : default@CreateModuleInfo cost memory 0.0471343994140625
+[2026-07-07T10:55:21.316] [DEBUG] debug-file - runTaskFromQueue task cost before running: 249 ms 
+[2026-07-07T10:55:21.316] [INFO] debug-file - Finished :entry:default@CreateModuleInfo... after 1 ms 
+[2026-07-07T10:55:21.321] [DEBUG] debug-file - Executing task :entry:default@GenerateMetadata
+[2026-07-07T10:55:21.322] [DEBUG] debug-file - Task 'entry:default@GenerateMetadata' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:55:21.324] [DEBUG] debug-file - Incremental task entry:default@GenerateMetadata pre-execution cost: 2 ms .
+[2026-07-07T10:55:21.325] [DEBUG] debug-file - entry : default@GenerateMetadata cost memory 0.09441375732421875
+[2026-07-07T10:55:21.326] [INFO] debug-file - UP-TO-DATE :entry:default@GenerateMetadata...  
+[2026-07-07T10:55:21.327] [DEBUG] debug-file - Executing task :entry:default@ConfigureCmake
+[2026-07-07T10:55:21.328] [DEBUG] debug-file - entry : default@ConfigureCmake cost memory 0.0160980224609375
+[2026-07-07T10:55:21.328] [DEBUG] debug-file - runTaskFromQueue task cost before running: 261 ms 
+[2026-07-07T10:55:21.328] [INFO] debug-file - Finished :entry:default@ConfigureCmake... after 1 ms 
+[2026-07-07T10:55:21.329] [DEBUG] debug-file - Executing task :entry:default@MergeProfile
+[2026-07-07T10:55:21.329] [DEBUG] debug-file - Task 'entry:default@MergeProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:55:21.333] [DEBUG] debug-file - Incremental task entry:default@MergeProfile pre-execution cost: 4 ms .
+[2026-07-07T10:55:21.333] [DEBUG] debug-file - entry : default@MergeProfile cost memory -1.5546951293945312
+[2026-07-07T10:55:21.333] [INFO] debug-file - UP-TO-DATE :entry:default@MergeProfile...  
+[2026-07-07T10:55:21.335] [DEBUG] debug-file - Executing task :entry:default@CreateBuildProfile
+[2026-07-07T10:55:21.335] [DEBUG] debug-file - Task 'entry:default@CreateBuildProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:55:21.337] [DEBUG] debug-file - Incremental task entry:default@CreateBuildProfile pre-execution cost: 2 ms .
+[2026-07-07T10:55:21.337] [DEBUG] debug-file - entry : default@CreateBuildProfile cost memory 0.09893798828125
+[2026-07-07T10:55:21.337] [INFO] debug-file - UP-TO-DATE :entry:default@CreateBuildProfile...  
+[2026-07-07T10:55:21.339] [DEBUG] debug-file - Executing task :entry:default@PreCheckSyscap
+[2026-07-07T10:55:21.339] [DEBUG] debug-file - entry : default@PreCheckSyscap cost memory 0.01638031005859375
+[2026-07-07T10:55:21.339] [DEBUG] debug-file - runTaskFromQueue task cost before running: 273 ms 
+[2026-07-07T10:55:21.339] [INFO] debug-file - Finished :entry:default@PreCheckSyscap... after 1 ms 
+[2026-07-07T10:55:21.341] [DEBUG] debug-file - Executing task :entry:default@GeneratePkgContextInfo
+[2026-07-07T10:55:21.344] [DEBUG] debug-file - Task 'entry:default@GeneratePkgContextInfo' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:55:21.345] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgContextInfo pre-execution cost: 1 ms .
+[2026-07-07T10:55:21.346] [DEBUG] debug-file - entry : default@GeneratePkgContextInfo cost memory 0.20442962646484375
+[2026-07-07T10:55:21.346] [INFO] debug-file - UP-TO-DATE :entry:default@GeneratePkgContextInfo...  
+[2026-07-07T10:55:21.350] [DEBUG] debug-file - Executing task :entry:default@ProcessIntegratedHsp
+[2026-07-07T10:55:21.350] [DEBUG] debug-file - entry:default@ProcessIntegratedHsp is not up-to-date, since the output file 'E:\PhoneAutoConnectWifi\CampusNetLogin\build\cache\default\integrated_hsp\integratedHspCache.json' does not exist.
+[2026-07-07T10:55:21.350] [DEBUG] debug-file - Incremental task entry:default@ProcessIntegratedHsp pre-execution cost: 1 ms .
+[2026-07-07T10:55:21.350] [DEBUG] debug-file - entry : default@ProcessIntegratedHsp cost memory 0.061309814453125
+[2026-07-07T10:55:21.351] [DEBUG] debug-file - runTaskFromQueue task cost before running: 284 ms 
+[2026-07-07T10:55:21.351] [INFO] debug-file - Finished :entry:default@ProcessIntegratedHsp... after 1 ms 
+[2026-07-07T10:55:21.353] [DEBUG] debug-file - Executing task :entry:default@BuildNativeWithCmake
+[2026-07-07T10:55:21.354] [DEBUG] debug-file - entry : default@BuildNativeWithCmake cost memory 0.01706695556640625
+[2026-07-07T10:55:21.354] [DEBUG] debug-file - runTaskFromQueue task cost before running: 287 ms 
+[2026-07-07T10:55:21.354] [INFO] debug-file - Finished :entry:default@BuildNativeWithCmake... after 1 ms 
+[2026-07-07T10:55:21.356] [DEBUG] debug-file - Executing task :entry:default@MakePackInfo
+[2026-07-07T10:55:21.360] [DEBUG] debug-file - Incremental task entry:default@MakePackInfo pre-execution cost: 3 ms .
+[2026-07-07T10:55:21.360] [DEBUG] debug-file - entry : default@MakePackInfo cost memory 0.11035919189453125
+[2026-07-07T10:55:21.361] [INFO] debug-file - UP-TO-DATE :entry:default@MakePackInfo...  
+[2026-07-07T10:55:21.362] [DEBUG] debug-file - Executing task :entry:default@SyscapTransform
+[2026-07-07T10:55:21.362] [DEBUG] debug-file - File: 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\main\syscap.json' from 'sysCapJsonPath' is not exists, just ignore.
+[2026-07-07T10:55:21.363] [DEBUG] debug-file - Task 'entry:default@SyscapTransform' cost while wrapping incremental declarations: 2 ms 
+[2026-07-07T10:55:21.366] [DEBUG] debug-file - entry:default@SyscapTransform is not up-to-date, since the output file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\syscap\default\rpcid.sc' does not exist.
+[2026-07-07T10:55:21.366] [DEBUG] debug-file - Incremental task entry:default@SyscapTransform pre-execution cost: 4 ms .
+[2026-07-07T10:55:21.367] [DEBUG] debug-file - entry : default@SyscapTransform cost memory 0.1634674072265625
+[2026-07-07T10:55:21.367] [DEBUG] debug-file - runTaskFromQueue task cost before running: 300 ms 
+[2026-07-07T10:55:21.367] [INFO] debug-file - Finished :entry:default@SyscapTransform... after 5 ms 
+[2026-07-07T10:55:21.369] [DEBUG] debug-file - Executing task :entry:default@ProcessProfile
+[2026-07-07T10:55:21.371] [DEBUG] debug-file - Task 'entry:default@ProcessProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:55:21.373] [DEBUG] debug-file - Incremental task entry:default@ProcessProfile pre-execution cost: 3 ms .
+[2026-07-07T10:55:21.374] [DEBUG] debug-file - entry : default@ProcessProfile cost memory -1.5142822265625
+[2026-07-07T10:55:21.374] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessProfile...  
+[2026-07-07T10:55:21.376] [DEBUG] debug-file - Executing task :entry:default@ProcessRouterMap
+[2026-07-07T10:55:21.380] [DEBUG] debug-file - Incremental task entry:default@ProcessRouterMap pre-execution cost: 3 ms .
+[2026-07-07T10:55:21.380] [DEBUG] debug-file - entry : default@ProcessRouterMap cost memory 0.15944671630859375
+[2026-07-07T10:55:21.381] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessRouterMap...  
+[2026-07-07T10:55:21.383] [DEBUG] debug-file - Executing task :entry:default@ProcessShareConfig
+[2026-07-07T10:55:21.387] [DEBUG] debug-file - Incremental task entry:default@ProcessShareConfig pre-execution cost: 4 ms .
+[2026-07-07T10:55:21.387] [DEBUG] debug-file - entry : default@ProcessShareConfig cost memory 0.1364898681640625
+[2026-07-07T10:55:21.388] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessShareConfig...  
+[2026-07-07T10:55:21.390] [DEBUG] debug-file - Executing task :entry:default@ProcessStartupConfig
+[2026-07-07T10:55:21.390] [DEBUG] debug-file - Task 'entry:default@ProcessStartupConfig' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:55:21.392] [DEBUG] debug-file - entry:default@ProcessStartupConfig is not up-to-date, since the output file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\startup\default\startup_config.json' does not exist.
+[2026-07-07T10:55:21.392] [DEBUG] debug-file - Incremental task entry:default@ProcessStartupConfig pre-execution cost: 2 ms .
+[2026-07-07T10:55:21.394] [DEBUG] debug-file - entry : default@ProcessStartupConfig cost memory 0.13819122314453125
+[2026-07-07T10:55:21.394] [DEBUG] debug-file - runTaskFromQueue task cost before running: 327 ms 
+[2026-07-07T10:55:21.395] [INFO] debug-file - Finished :entry:default@ProcessStartupConfig... after 4 ms 
+[2026-07-07T10:55:21.397] [DEBUG] debug-file - Executing task :entry:default@BuildNativeWithNinja
+[2026-07-07T10:55:21.398] [DEBUG] debug-file - entry : default@BuildNativeWithNinja cost memory 0.022979736328125
+[2026-07-07T10:55:21.398] [DEBUG] debug-file - runTaskFromQueue task cost before running: 331 ms 
+[2026-07-07T10:55:21.399] [INFO] debug-file - Finished :entry:default@BuildNativeWithNinja... after 1 ms 
+[2026-07-07T10:55:21.401] [DEBUG] debug-file - restool module names: entry; moduleName=entry, taskName=default@ProcessResource
+[2026-07-07T10:55:21.403] [DEBUG] debug-file - Executing task :entry:default@ProcessResource
+[2026-07-07T10:55:21.403] [DEBUG] debug-file - Task 'entry:default@ProcessResource' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:55:21.404] [DEBUG] debug-file - Incremental task entry:default@ProcessResource pre-execution cost: 2 ms .
+[2026-07-07T10:55:21.404] [DEBUG] debug-file - entry : default@ProcessResource cost memory 0.1436309814453125
+[2026-07-07T10:55:21.407] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessResource...  
+[2026-07-07T10:55:21.410] [DEBUG] debug-file - Executing task :entry:default@GenerateLoaderJson
+[2026-07-07T10:55:21.411] [DEBUG] debug-file - Task 'entry:default@GenerateLoaderJson' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:55:21.424] [DEBUG] debug-file - entry:default@GenerateLoaderJson is not up-to-date, since the task snapshots are different.
+[2026-07-07T10:55:21.425] [DEBUG] debug-file - Incremental task entry:default@GenerateLoaderJson pre-execution cost: 8 ms .
+[2026-07-07T10:55:21.431] [DEBUG] debug-file - entry : default@GenerateLoaderJson cost memory -1.0394668579101562
+[2026-07-07T10:55:21.432] [DEBUG] debug-file - runTaskFromQueue task cost before running: 365 ms 
+[2026-07-07T10:55:21.438] [INFO] debug-file - Finished :entry:default@GenerateLoaderJson... after 23 ms 
+[2026-07-07T10:55:21.440] [DEBUG] debug-file - Executing task :entry:default@ProcessLibs
+[2026-07-07T10:55:21.444] [DEBUG] debug-file - Incremental task entry:default@ProcessLibs pre-execution cost: 3 ms .
+[2026-07-07T10:55:21.444] [DEBUG] debug-file - entry : default@ProcessLibs cost memory 0.10213470458984375
+[2026-07-07T10:55:21.445] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessLibs...  
+[2026-07-07T10:55:21.448] [DEBUG] debug-file - restool module names: entry; moduleName=entry, taskName=default@CompileResource
+[2026-07-07T10:55:21.450] [DEBUG] debug-file - Executing task :entry:default@CompileResource
+[2026-07-07T10:55:21.466] [DEBUG] debug-file - Incremental task entry:default@CompileResource pre-execution cost: 15 ms .
+[2026-07-07T10:55:21.466] [DEBUG] debug-file - entry : default@CompileResource cost memory 0.5636444091796875
+[2026-07-07T10:55:21.467] [INFO] debug-file - UP-TO-DATE :entry:default@CompileResource...  
+[2026-07-07T10:55:21.468] [DEBUG] debug-file - Executing task :entry:default@DoNativeStrip
+[2026-07-07T10:55:21.469] [DEBUG] debug-file - Task 'entry:default@DoNativeStrip' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:55:21.470] [DEBUG] debug-file - Incremental task entry:default@DoNativeStrip pre-execution cost: 2 ms .
+[2026-07-07T10:55:21.470] [DEBUG] debug-file - entry : default@DoNativeStrip cost memory 0.0841064453125
+[2026-07-07T10:55:21.470] [INFO] debug-file - UP-TO-DATE :entry:default@DoNativeStrip...  
+[2026-07-07T10:55:21.474] [DEBUG] debug-file - Executing task :entry:default@CompileArkTS
+[2026-07-07T10:55:21.474] [DEBUG] debug-file - obfuscationOptions: undefined
+[2026-07-07T10:55:21.475] [DEBUG] debug-file - Task 'entry:default@CompileArkTS' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:55:21.482] [DEBUG] debug-file - entry:default@CompileArkTS is not up-to-date, since the input file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default' has been changed.
+[2026-07-07T10:55:21.482] [DEBUG] debug-file - Incremental task entry:default@CompileArkTS pre-execution cost: 5 ms .
+[2026-07-07T10:55:21.502] [DEBUG] debug-file - build config:
+[2026-07-07T10:55:21.502] [DEBUG] debug-file - {
+  moduleType: 'entry',
+  perf: 0,
+  targetName: '.default',
+  packageManagerType: 'ohpm',
+  localPropertiesPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\local.properties',
+  isPreview: false,
+  isOhosTest: false,
+  isLocalTest: false,
+  buildMode: 'Debug',
+  hotReloadBuild: undefined,
+  watchMode: 'false',
+  aceProfilePath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\res\\default\\resources\\base\\profile',
+  etsLoaderPath: 'D:\\Program Files\\Huawei\\DevEco Studio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader',
+  modulePath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry',
+  testFrameworkPar: {
+    testMode: undefined,
+    coveragePathFilter: undefined,
+    coverageMode: undefined
+  },
+  needCoverageInsert: false,
+  debugLine: false,
+  projectTopDir: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin',
+  compileSdkVersion: 22,
+  compatibleSdkVersion: 12,
+  originCompatibleSdkVersion: '5.0.0(12)',
+  compatibleSdkVersionStage: 'beta1',
+  bundleName: 'c***n',
+  etsLoaderVersion: '6.0.2.130',
+  etsLoaderReleaseType: 'Release',
+  aotCompileMode: 'type',
+  apPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\modules.ap',
+  entryModuleName: 'entry',
+  entryModuleVersion: '1.0.0',
+  entryPackageName: 'entry',
+  allModuleNameHash: '3977805de0cea42d482999ae060e94cbe1be68ef2329375e836440901d93fba1',
+  externalApiPaths: [
+    'D:\\Program Files\\Huawei\\DevEco Studio\\sdk\\default\\hms\\ets'
+  ],
+  compilerTypes: [],
+  isCrossplatform: false,
+  hvigorPluginFile: undefined,
+  compilePluginPath: undefined,
+  buildGeneratedProfilePath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\generated\\profile\\default',
+  bundleType: 'app',
+  arkTSVersion: undefined,
+  apiVersion: 22,
+  needCompleteSourcesMap: false,
+  isFaMode: false,
+  buildDir: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build',
+  deviceTypes: [ 'phone', 'tablet' ],
+  pkgContextInfo: {
+    '@ohos/hypium': {
+      packageName: '@ohos/hypium',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.19',
+      entryPath: 'index.js',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    entry: {
+      packageName: 'entry',
+      bundleName: '*****',
+      moduleName: '',
+      version: '',
+      entryPath: 'src/main/',
+      isSO: false,
+      dependencyAlias: ''
+    }
+  },
+  ohPackagePathMap: {},
+  dependencyAliasMap: {},
+  permission: {
+    requestPermissions: [ [Object], [Object], [Object], [Object] ],
+    definePermissions: undefined
+  },
+  useGetCurrentBundleName: false,
+  projectArkOption: { obfuscation: { ruleOptions: [Object] } },
+  sourceMapDir: undefined,
+  branchElimination: false,
+  transformLib: undefined,
+  tsImportSendable: false,
+  resolveConflictMode: true,
+  depName2RootPath: {},
+  depName2DepInfo: {},
+  rootPathSet: [ 'E:\\PhoneAutoConnectWifi\\CampusNetLogin' ],
+  useNativeResolver: true,
+  shouldEmitJs: true,
+  useTscResolve: false,
+  singleFileEmit: false,
+  userProjectConfig: {
+    autoLazyImport: false,
+    allowEmptyBundleName: false,
+    reExportCheckMode: 'noCheck',
+    executionMode: 'memory',
+    usePathPlaceholder: false,
+    writeRollupCache: true,
+    isExpandImportEnabled: false,
+    expandImportExclude: '',
+    lazyImportExclude: '',
+    lazyImportInclude: '',
+    ignoreCrossplatformCheck: false,
+    isHarDeduplicateEnabled: false,
+    skipOhModulesLint: false,
+    enableStrictCheckOHModule: false,
+    disableSendableCheckRules: [],
+    useDeclarationFileSignature: false,
+    customizedOptions: undefined,
+    integratedHsp: false,
+    isPreloadSoEnabled: false
+  },
+  executionMode: 'memory',
+  arkCompileCachePath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule',
+  autoLazyFilter: undefined,
+  isHarDeduplicateEnabled: false,
+  intermediateHarDuplicateDirPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\har_duplicate\\default',
+  autoLazyImport: false,
+  allowEmptyBundleName: false,
+  reExportCheckMode: 'noCheck',
+  usePathPlaceholder: false,
+  writeRollupCache: true,
+  isExpandImportEnabled: false,
+  expandImportExclude: '',
+  lazyImportExclude: '',
+  lazyImportInclude: '',
+  ignoreCrossplatformCheck: false,
+  skipOhModulesLint: false,
+  enableStrictCheckOHModule: false,
+  disableSendableCheckRules: [],
+  useDeclarationFileSignature: false,
+  customizedOptions: undefined,
+  integratedHsp: false,
+  isPreloadSoEnabled: false,
+  strictMode: {
+    caseSensitiveCheck: true,
+    useNormalizedOHMUrl: true,
+    noExternalImportByPath: true
+  },
+  useNormalizedOHMUrl: true,
+  caseSensitiveCheck: true,
+  aceModuleJsonPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\res\\default\\ark_module.json',
+  appResource: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\res\\default\\ResourceTable.txt',
+  rawFileResource: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\res\\default\\resources\\rawfile',
+  resourceTableHash: '1e62972318d51eb65b9ead8c7db943b9f9ba522a9790af95bc564c24d5822369',
+  runtimeOS: 'HarmonyOS',
+  sdkInfo: 'false:22:6.0.2.130:Release',
+  aceModuleRoot: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\src\\main\\ets',
+  compileMode: 'esmodule',
+  aceSuperVisualPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\src\\main\\supervisual',
+  aceBuildJson: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\loader\\default\\loader.json',
+  cachePath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule\\debug',
+  aceModuleBuild: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\loader_out\\default\\ets',
+  supportChunks: true,
+  declaredFilesPath: undefined,
+  shouldCollectDirectImportees: false,
+  isByteCodeHarOptimize: false,
+  expandImportPath: undefined,
+  pkgNameToPkgBriefInfo: {
+    entry: {
+      pkgRoot: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry',
+      originalSourceRoots: undefined,
+      sourceRoots: [Array],
+      pkgName: 'entry'
+    }
+  },
+  projectModel: {
+    'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\src\\main': {
+      moduleName: 'entry',
+      modulePkgPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry',
+      belongProjectPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin'
+    },
+    'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\.test\\default\\intermediates\\src\\ohosTest\\ets': {
+      moduleName: 'entry',
+      modulePkgPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry',
+      belongProjectPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin'
+    },
+    'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\src\\ohosTest': {
+      moduleName: 'entry',
+      modulePkgPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry',
+      belongProjectPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin'
+    },
+    'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry': {
+      moduleName: 'entry',
+      modulePkgPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry',
+      belongProjectPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin'
+    },
+    'E:\\PhoneAutoConnectWifi\\CampusNetLogin': {
+      moduleName: 'CampusNetLogin',
+      modulePkgPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin',
+      belongProjectPath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin'
+    }
+  },
+  pkgJsonFileHash: 'a0fa5de6076af307711d22af593aec6f44c597dbdee25d8e2c9ea358874c27a5',
+  allModulePaths: [ 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry' ],
+  routerMap: {},
+  obfuscationOptions: undefined,
+  byteCodeHarToDependencyKeys: undefined,
+  compileBlockPkg: [],
+  mockParams: {
+    decorator: '@MockSetup',
+    packageName: '@ohos/hamock',
+    etsSourceRootPath: 'src/main/ets',
+    mockConfigPath: undefined,
+    mockConfigKey2ModuleInfo: {},
+    source2ModuleIdMap: {}
+  },
+  copyCodeResourceEnable: true,
+  copyCodeResourceExcludes: [],
+  copyCodeResourceIncludes: undefined,
+  uiTransformOptimization: false,
+  sdkPath: 'D:/Program Files/Huawei/DevEco Studio/sdk',
+  needPreloadSoFileSet: {},
+  preloadSoFilePath: 'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\preload\\default\\preload.json',
+  useSourceHash: false,
+  localModuleParamMap: {},
+  otherPaths: {
+    'entry/*': [
+      '..\\*',
+      '..\\..\\..\\build\\default\\generated\\profile\\default\\*'
+    ]
+  },
+  collectImportersConfig: undefined
+}
+[2026-07-07T10:55:21.503] [DEBUG] debug-file - Compile arkts with external api path: D:\Program Files\Huawei\DevEco Studio\sdk\default\hms\ets
+[2026-07-07T10:55:21.505] [DEBUG] debug-file - default@CompileArkTS work[4] is submitted.
+[2026-07-07T10:55:21.505] [DEBUG] debug-file - default@CompileArkTS work[4] is pushed to ready queue.
+[2026-07-07T10:55:21.506] [DEBUG] debug-file - default@CompileArkTS work[4] is not dispatched.
+[2026-07-07T10:55:21.506] [DEBUG] debug-file - CopyResources startTime: 140378231078300
+[2026-07-07T10:55:21.506] [DEBUG] debug-file - default@CompileArkTS work[5] is submitted.
+[2026-07-07T10:55:21.506] [DEBUG] debug-file - default@CompileArkTS work[5] is pushed to ready queue.
+[2026-07-07T10:55:21.507] [DEBUG] debug-file - default@CompileArkTS work[5] is not dispatched.
+[2026-07-07T10:55:21.516] [DEBUG] debug-file - default@CompileArkTS work[6] is submitted.
+[2026-07-07T10:55:21.516] [DEBUG] debug-file - default@CompileArkTS work[6] is pushed to ready queue.
+[2026-07-07T10:55:21.516] [DEBUG] debug-file - default@CompileArkTS work[6] is not dispatched.
+[2026-07-07T10:55:21.516] [DEBUG] debug-file - entry : default@CompileArkTS cost memory 1.9359207153320312
+[2026-07-07T10:55:21.518] [DEBUG] debug-file - Executing task :entry:default@BuildJS
+[2026-07-07T10:55:21.519] [DEBUG] debug-file - Task 'entry:default@BuildJS' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:55:21.525] [DEBUG] debug-file - entry : default@BuildJS cost memory -1.558319091796875
+[2026-07-07T10:55:21.525] [DEBUG] debug-file - runTaskFromQueue task cost before running: 458 ms 
+[2026-07-07T10:55:21.526] [INFO] debug-file - Finished :entry:default@BuildJS... after 7 ms 
+[2026-07-07T10:55:21.528] [DEBUG] debug-file - Executing task :entry:default@CacheNativeLibs
+[2026-07-07T10:55:21.529] [DEBUG] debug-file - Task 'entry:default@CacheNativeLibs' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:55:21.531] [DEBUG] debug-file - Incremental task entry:default@CacheNativeLibs pre-execution cost: 2 ms .
+[2026-07-07T10:55:21.531] [DEBUG] debug-file - entry : default@CacheNativeLibs cost memory 0.0985565185546875
+[2026-07-07T10:55:21.532] [INFO] debug-file - UP-TO-DATE :entry:default@CacheNativeLibs...  
+[2026-07-07T10:55:21.620] [DEBUG] debug-file - A work dispatched to worker[7] failed because unable to get work from ready queue.
+[2026-07-07T10:55:21.620] [DEBUG] debug-file - Create  resident worker with id: 6.
+[2026-07-07T10:55:21.622] [DEBUG] debug-file - default@CompileArkTS work[5] has been dispatched to worker[6].
+[2026-07-07T10:55:21.623] [DEBUG] debug-file - A work dispatched to worker[7] failed because unable to get work from ready queue.
+[2026-07-07T10:55:21.623] [DEBUG] debug-file - A work dispatched to worker[6] failed because of worker busy.
+[2026-07-07T10:55:21.623] [DEBUG] debug-file - A work dispatched to worker[5] failed because unable to get work from ready queue.
+[2026-07-07T10:55:21.623] [DEBUG] debug-file - default@CompileArkTS work[4] has been dispatched to worker[4].
+[2026-07-07T10:55:21.623] [DEBUG] debug-file - A work dispatched to worker[7] failed because unable to get work from ready queue.
+[2026-07-07T10:55:21.623] [DEBUG] debug-file - A work dispatched to worker[6] failed because of worker busy.
+[2026-07-07T10:55:21.624] [DEBUG] debug-file - A work dispatched to worker[5] failed because unable to get work from ready queue.
+[2026-07-07T10:55:21.624] [DEBUG] debug-file - A work dispatched to worker[4] failed because of worker busy.
+[2026-07-07T10:55:21.624] [DEBUG] debug-file - default@CompileArkTS work[6] has been dispatched to worker[3].
+[2026-07-07T10:55:22.920] [DEBUG] debug-file - Ark compile task finished.finished time is 140379645197600
+[2026-07-07T10:55:22.920] [DEBUG] debug-file - worker[3] has one work done.
+[2026-07-07T10:55:22.922] [DEBUG] debug-file - default@CompileArkTS work[6] done.
+[2026-07-07T10:55:23.245] [DEBUG] debug-file - A work dispatched to worker[3] failed because unable to get work from ready queue.
+[2026-07-07T10:55:23.274] [WARN] debug-file - [33mWARN: [33m[33mArkTS:WARN File: E:/PhoneAutoConnectWifi/CampusNetLogin/entry/src/main/ets/service/LoginService.ets:416:13
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: E:/PhoneAutoConnectWifi/CampusNetLogin/entry/src/main/ets/service/LoginService.ets:417:13
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: E:/PhoneAutoConnectWifi/CampusNetLogin/entry/src/main/ets/service/LoginService.ets:418:13
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: E:/PhoneAutoConnectWifi/CampusNetLogin/entry/src/main/ets/service/LoginService.ets:430:13
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: E:/PhoneAutoConnectWifi/CampusNetLogin/entry/src/main/ets/service/LoginService.ets:440:39
+ 'decode' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: E:/PhoneAutoConnectWifi/CampusNetLogin/entry/src/main/ets/pages/Index.ets:395:22
+ 'showToast' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: E:/PhoneAutoConnectWifi/CampusNetLogin/entry/src/main/ets/pages/Index.ets:477:7
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: E:/PhoneAutoConnectWifi/CampusNetLogin/entry/src/main/ets/pages/Index.ets:477:20
+ 'showToast' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: E:/PhoneAutoConnectWifi/CampusNetLogin/entry/src/main/ets/pages/Index.ets:916:13
+ The system capacity of this api 'backgroundTaskManager' is not supported on all devices
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: E:/PhoneAutoConnectWifi/CampusNetLogin/entry/src/main/ets/pages/Index.ets:932:7
+ The system capacity of this api 'backgroundTaskManager' is not supported on all devices
+[39m[39m
+
+[2026-07-07T10:55:23.275] [DEBUG] debug-file - Ark compile task finished.finished time is 140379999617400
+[2026-07-07T10:55:23.275] [DEBUG] debug-file - worker[4] has one work done.
+[2026-07-07T10:55:23.278] [DEBUG] debug-file - default@CompileArkTS work[4] done.
+[2026-07-07T10:55:23.278] [DEBUG] debug-file - A work dispatched to worker[4] failed because unable to get work from ready queue.
+[2026-07-07T10:55:23.835] [DEBUG] debug-file - worker[6] has one work done.
+[2026-07-07T10:55:23.835] [DEBUG] debug-file - CopyResources is end, endTime: 140380559805800
+[2026-07-07T10:55:23.835] [DEBUG] debug-file - default@CompileArkTS work[5] done.
+[2026-07-07T10:55:23.835] [DEBUG] debug-file - A work dispatched to worker[6] failed because unable to get work from ready queue.
+[2026-07-07T10:55:23.839] [INFO] debug-file - Finished :entry:default@CompileArkTS... after 1 s 722 ms 
+[2026-07-07T10:55:23.841] [DEBUG] debug-file - Executing task :entry:default@GeneratePkgModuleJson
+[2026-07-07T10:55:23.841] [DEBUG] debug-file - File: 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\preload\default\preload.json' from 'preloadSoJsonPath' is not exists, just ignore.
+[2026-07-07T10:55:23.841] [DEBUG] debug-file - Error occurs while handling @Input 'shouldDeduplicateHar': The "data" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received undefined
+[2026-07-07T10:55:23.842] [DEBUG] debug-file - Task 'entry:default@GeneratePkgModuleJson' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:55:23.843] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgModuleJson pre-execution cost: 1 ms .
+[2026-07-07T10:55:23.843] [DEBUG] debug-file - entry : default@GeneratePkgModuleJson cost memory 0.11171722412109375
+[2026-07-07T10:55:23.843] [INFO] debug-file - UP-TO-DATE :entry:default@GeneratePkgModuleJson...  
+[2026-07-07T10:55:23.844] [DEBUG] debug-file - Executing task :entry:default@ProcessCompiledResources
+[2026-07-07T10:55:23.844] [DEBUG] debug-file - File: 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\preload\default\preload.json' from 'preloadSoJsonPath' is not exists, just ignore.
+[2026-07-07T10:55:23.844] [DEBUG] debug-file - Task 'entry:default@ProcessCompiledResources' cost while wrapping incremental declarations: 1 ms 
+[2026-07-07T10:55:23.845] [DEBUG] debug-file - entry : default@ProcessCompiledResources cost memory 0.06316375732421875
+[2026-07-07T10:55:23.845] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 778 ms 
+[2026-07-07T10:55:23.845] [INFO] debug-file - Finished :entry:default@ProcessCompiledResources... after 2 ms 
+[2026-07-07T10:55:23.847] [DEBUG] debug-file - Executing task :entry:default@PackageHap
+[2026-07-07T10:55:23.860] [DEBUG] debug-file - entry:default@PackageHap is not up-to-date, since the input file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader_out\default\ets' has been changed.
+[2026-07-07T10:55:23.860] [DEBUG] debug-file - Incremental task entry:default@PackageHap pre-execution cost: 11 ms .
+[2026-07-07T10:55:23.861] [DEBUG] debug-file - Use tool [D:\Program Files\Huawei\DevEco Studio\sdk\default\openharmony\toolchains\lib\app_packing_tool.jar]
+ [
+  'java',
+  '-Dfile.encoding=GBK',
+  '-jar',
+  'D:\\Program Files\\Huawei\\DevEco Studio\\sdk\\default\\openharmony\\toolchains\\lib\\app_packing_tool.jar',
+  '--mode',
+  'hap',
+  '--force',
+  'true',
+  '--lib-path',
+  'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\stripped_native_libs\\default',
+  '--json-path',
+  'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\package\\default\\module.json',
+  '--resources-path',
+  'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\res\\default\\resources',
+  '--index-path',
+  'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\res\\default\\resources.index',
+  '--pack-info-path',
+  'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\outputs\\default\\pack.info',
+  '--out-path',
+  'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\outputs\\default\\entry-default-unsigned.hap',
+  '--ets-path',
+  'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\loader_out\\default\\ets',
+  '--pkg-context-path',
+  'E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\loader\\default\\pkgContextInfo.json'
+]
+[2026-07-07T10:55:23.908] [DEBUG] debug-file - java daemon socket received message:{"code":0,"message":"pack success"}
+[2026-07-07T10:55:23.912] [DEBUG] debug-file - entry : default@PackageHap cost memory -1.1103897094726562
+[2026-07-07T10:55:23.912] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 845 ms 
+[2026-07-07T10:55:23.914] [INFO] debug-file - Finished :entry:default@PackageHap... after 65 ms 
+[2026-07-07T10:55:23.916] [DEBUG] debug-file - Executing task :entry:default@PackingCheck
+[2026-07-07T10:55:23.922] [DEBUG] debug-file - entry : default@PackingCheck cost memory 0.3391571044921875
+[2026-07-07T10:55:23.922] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 855 ms 
+[2026-07-07T10:55:23.922] [INFO] debug-file - Finished :entry:default@PackingCheck... after 7 ms 
+[2026-07-07T10:55:23.923] [DEBUG] debug-file - Executing task :entry:default@SignHap
+[2026-07-07T10:55:23.926] [DEBUG] debug-file - entry:default@SignHap is not up-to-date, since the input file 'E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\outputs\default\entry-default-unsigned.hap' has been changed.
+[2026-07-07T10:55:23.926] [DEBUG] debug-file - Incremental task entry:default@SignHap pre-execution cost: 2 ms .
+[2026-07-07T10:55:23.960] [DEBUG] debug-file - java daemon socket close code:1000 reason:close by user
+[2026-07-07T10:55:23.993] [DEBUG] debug-file - java daemon socket received message:{"code":0,"message":"verify profile success"}
+[2026-07-07T10:55:23.999] [DEBUG] debug-file - java daemon socket close code:1000 reason:close by user
+[2026-07-07T10:55:24.228] [DEBUG] debug-file - java daemon socket received message:{"code":0,"message":"sign app success"}
+[2026-07-07T10:55:24.229] [DEBUG] debug-file - entry : default@SignHap cost memory 0.575958251953125
+[2026-07-07T10:55:24.230] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 163 ms 
+[2026-07-07T10:55:24.231] [INFO] debug-file - Finished :entry:default@SignHap... after 307 ms 
+[2026-07-07T10:55:24.234] [DEBUG] debug-file - Executing task :entry:default@CollectDebugSymbol
+[2026-07-07T10:55:24.237] [DEBUG] debug-file - entry : default@CollectDebugSymbol cost memory 0.08832550048828125
+[2026-07-07T10:55:24.237] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 170 ms 
+[2026-07-07T10:55:24.237] [INFO] debug-file - Finished :entry:default@CollectDebugSymbol... after 3 ms 
+[2026-07-07T10:55:24.238] [DEBUG] debug-file - Executing task :entry:assembleHap
+[2026-07-07T10:55:24.238] [DEBUG] debug-file - entry : assembleHap cost memory 0.01419830322265625
+[2026-07-07T10:55:24.238] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 171 ms 
+[2026-07-07T10:55:24.239] [INFO] debug-file - Finished :entry:assembleHap... after 1 ms 
+[2026-07-07T10:55:24.256] [INFO] debug-file - BUILD SUCCESSFUL in 3 s 189 ms 
+[2026-07-07T10:55:24.258] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\PhoneAutoConnectWifi\CampusNetLogin\AppScope\app.json5 cache by regenerate.
+[2026-07-07T10:55:24.259] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\main\module.json5 cache by regenerate.
+[2026-07-07T10:55:24.259] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\main\resources\base\profile\form_config.json cache by regenerate.
+[2026-07-07T10:55:24.260] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\PhoneAutoConnectWifi\CampusNetLogin\build-profile.json5 cache by regenerate.
+[2026-07-07T10:55:24.260] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build-profile.json5 cache by regenerate.
+[2026-07-07T10:55:24.260] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\main\resources\base\profile\main_pages.json cache by regenerate.
+[2026-07-07T10:55:24.261] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\PhoneAutoConnectWifi\CampusNetLogin\hvigor\hvigor-config.json5 cache by regenerate.
+[2026-07-07T10:55:24.261] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\oh-package.json5 cache by regenerate.
+[2026-07-07T10:55:24.262] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\PhoneAutoConnectWifi\CampusNetLogin\oh-package.json5 cache by regenerate.
+[2026-07-07T10:55:24.263] [DEBUG] debug-file - Incremental task entry:default@PreBuild post-execution cost:6 ms .
+[2026-07-07T10:55:24.263] [DEBUG] debug-file - Update task entry:default@CreateModuleInfo output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\generated\profile\default\ModuleInfo.ts cache.
+[2026-07-07T10:55:24.263] [DEBUG] debug-file - Incremental task entry:default@CreateModuleInfo post-execution cost:1 ms .
+[2026-07-07T10:55:24.263] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@GenerateMetadata is up-to-date.
+[2026-07-07T10:55:24.263] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@MergeProfile is up-to-date.
+[2026-07-07T10:55:24.263] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@CreateBuildProfile is up-to-date.
+[2026-07-07T10:55:24.264] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@GeneratePkgContextInfo is up-to-date.
+[2026-07-07T10:55:24.264] [DEBUG] debug-file - Update task entry:default@ProcessIntegratedHsp output file:E:\PhoneAutoConnectWifi\CampusNetLogin\build\cache\default\integrated_hsp\integratedHspCache.json cache.
+[2026-07-07T10:55:24.264] [DEBUG] debug-file - Incremental task entry:default@ProcessIntegratedHsp post-execution cost:1 ms .
+[2026-07-07T10:55:24.264] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@MakePackInfo is up-to-date.
+[2026-07-07T10:55:24.264] [DEBUG] debug-file - Update task entry:default@SyscapTransform input file:D:\Program Files\Huawei\DevEco Studio\sdk\default\openharmony\toolchains\syscap_tool.exe cache by regenerate.
+[2026-07-07T10:55:24.265] [DEBUG] debug-file - Update task entry:default@SyscapTransform input file:D:\Program Files\Huawei\DevEco Studio\sdk\default\openharmony\ets\api\device-define cache by regenerate.
+[2026-07-07T10:55:24.269] [DEBUG] debug-file - Update task entry:default@SyscapTransform output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\syscap\default\rpcid.sc cache.
+[2026-07-07T10:55:24.270] [DEBUG] debug-file - Incremental task entry:default@SyscapTransform post-execution cost:6 ms .
+[2026-07-07T10:55:24.270] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessProfile is up-to-date.
+[2026-07-07T10:55:24.270] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessRouterMap is up-to-date.
+[2026-07-07T10:55:24.270] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessShareConfig is up-to-date.
+[2026-07-07T10:55:24.271] [DEBUG] debug-file - Update task entry:default@ProcessStartupConfig input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2026-07-07T10:55:24.271] [DEBUG] debug-file - Update task entry:default@ProcessStartupConfig output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\startup\default\startup_config.json cache.
+[2026-07-07T10:55:24.272] [DEBUG] debug-file - Incremental task entry:default@ProcessStartupConfig post-execution cost:2 ms .
+[2026-07-07T10:55:24.272] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessResource is up-to-date.
+[2026-07-07T10:55:24.273] [DEBUG] debug-file - Update task entry:default@GenerateLoaderJson input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2026-07-07T10:55:24.274] [DEBUG] debug-file - Update task entry:default@GenerateLoaderJson input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\router_map\default\temp-router-map.json cache by regenerate.
+[2026-07-07T10:55:24.274] [DEBUG] debug-file - Update task entry:default@GenerateLoaderJson output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default\loader.json cache.
+[2026-07-07T10:55:24.275] [DEBUG] debug-file - Update task entry:default@GenerateLoaderJson output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default\widget_loader.json cache.
+[2026-07-07T10:55:24.276] [DEBUG] debug-file - Incremental task entry:default@GenerateLoaderJson post-execution cost:4 ms .
+[2026-07-07T10:55:24.276] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessLibs is up-to-date.
+[2026-07-07T10:55:24.276] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@CompileResource is up-to-date.
+[2026-07-07T10:55:24.276] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@DoNativeStrip is up-to-date.
+[2026-07-07T10:55:24.278] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default cache from map.
+[2026-07-07T10:55:24.278] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\ResourceTable.txt cache by regenerate.
+[2026-07-07T10:55:24.278] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\ark_module.json cache by regenerate.
+[2026-07-07T10:55:24.279] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\resources\base\profile cache by regenerate.
+[2026-07-07T10:55:24.279] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\main\ets cache by regenerate.
+[2026-07-07T10:55:24.284] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2026-07-07T10:55:24.284] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\src\main\resources\base\profile\form_config.json cache by regenerate.
+[2026-07-07T10:55:24.285] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\generated\profile\default\BuildProfile.ets cache by regenerate.
+[2026-07-07T10:55:24.285] [DEBUG] debug-file - Update task entry:default@CompileArkTS output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader_out\default\ets cache.
+[2026-07-07T10:55:24.287] [DEBUG] debug-file - Incremental task entry:default@CompileArkTS post-execution cost:12 ms .
+[2026-07-07T10:55:24.290] [DEBUG] debug-file - Update task entry:default@BuildJS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default cache by regenerate.
+[2026-07-07T10:55:24.292] [DEBUG] debug-file - Update task entry:default@BuildJS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\ResourceTable.txt cache by regenerate.
+[2026-07-07T10:55:24.292] [DEBUG] debug-file - Update task entry:default@BuildJS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\ark_module.json cache by regenerate.
+[2026-07-07T10:55:24.292] [DEBUG] debug-file - Update task entry:default@BuildJS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\resources\base\profile cache by regenerate.
+[2026-07-07T10:55:24.293] [DEBUG] debug-file - Update task entry:default@BuildJS input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2026-07-07T10:55:24.294] [DEBUG] debug-file - Update task entry:default@BuildJS output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader_out\default\js cache.
+[2026-07-07T10:55:24.295] [DEBUG] debug-file - Incremental task entry:default@BuildJS post-execution cost:8 ms .
+[2026-07-07T10:55:24.295] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@CacheNativeLibs is up-to-date.
+[2026-07-07T10:55:24.295] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@GeneratePkgModuleJson is up-to-date.
+[2026-07-07T10:55:24.295] [DEBUG] debug-file - Incremental task entry:default@ProcessCompiledResources post-execution cost:1 ms .
+[2026-07-07T10:55:24.298] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\stripped_native_libs\default cache by regenerate.
+[2026-07-07T10:55:24.298] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\module.json cache by regenerate.
+[2026-07-07T10:55:24.298] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\resources cache by regenerate.
+[2026-07-07T10:55:24.302] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\res\default\resources.index cache by regenerate.
+[2026-07-07T10:55:24.303] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\outputs\default\pack.info cache by regenerate.
+[2026-07-07T10:55:24.304] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader_out\default\ets cache from map.
+[2026-07-07T10:55:24.304] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2026-07-07T10:55:24.305] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader_out\default\ets\sourceMaps.map cache by regenerate.
+[2026-07-07T10:55:24.305] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\generated\profile\default\BuildProfile.ets cache by regenerate.
+[2026-07-07T10:55:24.306] [DEBUG] debug-file - Update task entry:default@PackageHap output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\outputs\default\entry-default-unsigned.hap cache.
+[2026-07-07T10:55:24.307] [DEBUG] debug-file - Update task entry:default@PackageHap output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\source_map\default\sourceMaps.map cache.
+[2026-07-07T10:55:24.307] [DEBUG] debug-file - Update task entry:default@PackageHap output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\outputs\default\mapping\sourceMaps.map cache.
+[2026-07-07T10:55:24.308] [DEBUG] debug-file - Incremental task entry:default@PackageHap post-execution cost:13 ms .
+[2026-07-07T10:55:24.308] [DEBUG] debug-file - Update task entry:default@SignHap input file:C:\Users\15294\.ohos\config\default_CampusNetLogin_l4_aH1OFwbfW0zDLs66wnZqTs8cLg-ZcgDTjcg79mj8=.cer cache by regenerate.
+[2026-07-07T10:55:24.309] [DEBUG] debug-file - Update task entry:default@SignHap input file:C:\Users\15294\.ohos\config\default_CampusNetLogin_l4_aH1OFwbfW0zDLs66wnZqTs8cLg-ZcgDTjcg79mj8=.p7b cache by regenerate.
+[2026-07-07T10:55:24.309] [DEBUG] debug-file - Update task entry:default@SignHap input file:C:\Users\15294\.ohos\config\default_CampusNetLogin_l4_aH1OFwbfW0zDLs66wnZqTs8cLg-ZcgDTjcg79mj8=.p12 cache by regenerate.
+[2026-07-07T10:55:24.310] [DEBUG] debug-file - Update task entry:default@SignHap input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\outputs\default\entry-default-unsigned.hap cache from map.
+[2026-07-07T10:55:24.310] [DEBUG] debug-file - Update task entry:default@SignHap output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\outputs\default\entry-default-signed.hap cache.
+[2026-07-07T10:55:24.311] [DEBUG] debug-file - Incremental task entry:default@SignHap post-execution cost:4 ms .
+[2026-07-07T10:55:24.312] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\loader_out\default\ets\sourceMaps.map cache by regenerate.
+[2026-07-07T10:55:24.312] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol input file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\intermediates\libs\default cache by regenerate.
+[2026-07-07T10:55:24.312] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol output file:E:\PhoneAutoConnectWifi\CampusNetLogin\entry\build\default\outputs\default\symbol cache.
+[2026-07-07T10:55:24.313] [DEBUG] debug-file - Incremental task entry:default@CollectDebugSymbol post-execution cost:2 ms .
+[2026-07-07T10:55:24.354] [DEBUG] debug-file - Cleanup worker 6.
+[2026-07-07T10:55:24.355] [DEBUG] debug-file - Worker 6 has been cleaned up.
+[2026-07-07T10:55:24.355] [DEBUG] debug-file - Current idle worker size: 2.
+[2026-07-07T10:55:24.355] [DEBUG] debug-file - Current resident worker size: 3.
+[2026-07-07T10:55:24.356] [DEBUG] debug-file - hvigor build process will be closed.
+[2026-07-07T10:55:24.356] [DEBUG] debug-file - java daemon socket close code:1000 reason:close by user
+[2026-07-07T10:55:24.378] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-07T10:55:24.381] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-07T10:55:24.382] [DEBUG] debug-file - worker[6] exits with exit code 1.
+[2026-07-07T10:55:24.383] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-07T10:55:24.383] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
