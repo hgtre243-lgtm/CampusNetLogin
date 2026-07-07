@@ -1,0 +1,8 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "校园网自动登录主模块" },
+    { "name": "EntryAbility_desc", "value": "校园网自动登录" },
+    { "name": "EntryAbility_label", "value": "校园网登录" },
+    { "name": "worker_desc", "value": "后台网络保活任务" }
+  ]
+}

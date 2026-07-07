@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\15294\\.ohos\\config\\default_CampusNetLogin_l4_aH1OFwbfW0zDLs66wnZqTs8cLg-ZcgDTjcg79mj8=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B16A8D78646B15EC3B97578DDDC2D7A8999059B2C233615F1A41A466BB3A0B6AC92733307B04B6C",
+          "profile": "C:\\Users\\15294\\.ohos\\config\\default_CampusNetLogin_l4_aH1OFwbfW0zDLs66wnZqTs8cLg-ZcgDTjcg79mj8=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\15294\\.ohos\\config\\default_CampusNetLogin_l4_aH1OFwbfW0zDLs66wnZqTs8cLg-ZcgDTjcg79mj8=.p12",
+          "storePassword": "0000001B7F384DF86D0263AF67FC13D8FF86A88BB674DF0DF8D294696C9B498E25E49ABC6C39659296B2D6"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "5.0.0(12)",
+        "targetSdkVersion": "5.0.0(12)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

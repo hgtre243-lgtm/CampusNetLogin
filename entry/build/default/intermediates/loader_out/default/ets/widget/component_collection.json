@@ -1,0 +1,10 @@
+{
+  "entry\\src\\main\\ets\\widget\\pages\\WidgetCard.ets": [
+    "Stack",
+    "Column",
+    "Row",
+    "Text",
+    "Blank",
+    "If"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "ohos-module-entry": {
+    "SELECT_TARGET": "default",
+    "MODULE_BUILD_DIR": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build",
+    "TARGETS": {
+      "default": {
+        "SOURCE_ROOT": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\src\\main",
+        "RESOURCES_PATH": [
+          "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\src\\main\\resources"
+        ],
+        "BUILD_PATH": {
+          "OUTPUT_PATH": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\outputs\\default",
+          "INTERMEDIA_PATH": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\loader_out\\default",
+          "JS_LITE_ASSETS_PATH": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\loader_out_lite\\default",
+          "RES_PATH": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\res\\default",
+          "RES_PROFILE_PATH": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
+          "WORKER_LOADER": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\loader\\default\\loader.json",
+          "MANIFEST_JSON": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\manifest\\default",
+          "OUTPUT_METADATA_JSON": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\hap_metadata\\default\\output_metadata.json",
+          "SOURCE_MAP_DIR": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\source_map\\default"
+        },
+        "BUILD_OPTION": {
+          "debuggable": true
+        }
+      },
+      "ohosTest": {
+        "SOURCE_ROOT": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\src\\ohosTest",
+        "RESOURCES_PATH": [
+          "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\src\\ohosTest\\resources"
+        ],
+        "BUILD_PATH": {
+          "OUTPUT_PATH": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\outputs\\ohosTest",
+          "INTERMEDIA_PATH": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\loader_out\\ohosTest",
+          "JS_LITE_ASSETS_PATH": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
+          "RES_PATH": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\res\\ohosTest",
+          "RES_PROFILE_PATH": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
+          "WORKER_LOADER": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
+          "MANIFEST_JSON": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\manifest\\ohosTest",
+          "OUTPUT_METADATA_JSON": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\hap_metadata\\ohosTest\\output_metadata.json",
+          "SOURCE_MAP_DIR": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry\\build\\default\\intermediates\\source_map\\ohosTest"
+        },
+        "BUILD_OPTION": {
+          "debuggable": true
+        }
+      }
+    },
+    "BUILD_OPTION": {
+      "default-default": {
+        "debuggable": true,
+        "copyFrom": "default",
+        "strictMode": {
+          "caseSensitiveCheck": true,
+          "useNormalizedOHMUrl": true
+        },
+        "arkOptions": {
+          "obfuscation": {
+            "ruleOptions": {
+              "enable": false
+            }
+          }
+        },
+        "name": "debug"
+      }
+    },
+    "BUILD_PROFILE_OPT": {
+      "apiType": "stageMode",
+      "buildOption": {
+        "arkOptions": {
+          "obfuscation": {
+            "ruleOptions": {
+              "enable": false
+            }
+          }
+        }
+      },
+      "buildOptionSet": [
+        {
+          "name": "release",
+          "arkOptions": {
+            "obfuscation": {
+              "ruleOptions": {
+                "enable": false
+              }
+            }
+          }
+        },
+        {
+          "name": "default"
+        },
+        {
+          "name": "debug"
+        }
+      ],
+      "targets": [
+        {
+          "name": "default"
+        },
+        {
+          "name": "ohosTest"
+        }
+      ]
+    },
+    "BUILD_CACHE_DIR": ""
+  },
+  "ohos-project": {
+    "SELECT_PRODUCT_NAME": "default",
+    "MODULE_BUILD_DIR": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\build",
+    "BUNDLE_NAME": "com.campus.netlogin",
+    "VERSION_CODE": 1000000,
+    "VERSION_NAME": "1.0.0",
+    "BUILD_PATH": {
+      "OUTPUT_PATH": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\build\\outputs\\default"
+    },
+    "MODULES": [
+      {
+        "name": "entry",
+        "srcPath": "E:\\PhoneAutoConnectWifi\\CampusNetLogin\\entry",
+        "targets": [
+          {
+            "name": "default",
+            "applyToProducts": [
+              "default"
+            ]
+          }
+        ],
+        "belongProjectPath": "E:\\PhoneAutoConnectWifi\\CampusNetLogin"
+      }
+    ],
+    "PROFILE_OPT": {
+      "app": {
+        "signingConfigs": [
+          {
+            "name": "default",
+            "type": "HarmonyOS",
+            "material": {
+              "certpath": "C:\\Users\\15294\\.ohos\\config\\default_CampusNetLogin_l4_aH1OFwbfW0zDLs66wnZqTs8cLg-ZcgDTjcg79mj8=.cer",
+              "keyAlias": "debugKey",
+              "keyPassword": "0000001B16A8D78646B15EC3B97578DDDC2D7A8999059B2C233615F1A41A466BB3A0B6AC92733307B04B6C",
+              "profile": "C:\\Users\\15294\\.ohos\\config\\default_CampusNetLogin_l4_aH1OFwbfW0zDLs66wnZqTs8cLg-ZcgDTjcg79mj8=.p7b",
+              "signAlg": "SHA256withECDSA",
+              "storeFile": "C:\\Users\\15294\\.ohos\\config\\default_CampusNetLogin_l4_aH1OFwbfW0zDLs66wnZqTs8cLg-ZcgDTjcg79mj8=.p12",
+              "storePassword": "0000001B7F384DF86D0263AF67FC13D8FF86A88BB674DF0DF8D294696C9B498E25E49ABC6C39659296B2D6"
+            }
+          }
+        ],
+        "products": [
+          {
+            "name": "default",
+            "signingConfig": "default",
+            "compatibleSdkVersion": "5.0.0(12)",
+            "targetSdkVersion": "5.0.0(12)",
+            "runtimeOS": "HarmonyOS",
+            "buildOption": {
+              "strictMode": {
+                "caseSensitiveCheck": true,
+                "useNormalizedOHMUrl": true
+              }
+            }
+          }
+        ],
+        "buildModeSet": [
+          {
+            "name": "debug"
+          },
+          {
+            "name": "release"
+          }
+        ]
+      },
+      "modules": [
+        {
+          "name": "entry",
+          "srcPath": "./entry",
+          "targets": [
+            {
+              "name": "default",
+              "applyToProducts": [
+                "default"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "CONFIG_PROPERTIES": {
+      "enableSignTask": true,
+      "skipNativeIncremental": false,
+      "hvigor.keepDependency": true
+    },
+    "OVERALL_PROJECT_PATHS": [
+      "E:\\PhoneAutoConnectWifi\\CampusNetLogin"
+    ],
+    "BUILD_CACHE_DIR": ""
+  }
+}
