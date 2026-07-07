@@ -123,6 +123,7 @@ struct Index {
     this.loadConfig();
   }
   aboutToDisappear(): void {
+    // UI timers - always clean up
     if (this.initTimer !== -1) {
       clearTimeout(this.initTimer);
       this.initTimer = -1;
@@ -135,24 +136,25 @@ struct Index {
       clearTimeout(this.connectDelayTimer);
       this.connectDelayTimer = -1;
     }
-    this.stopWiFiReconnectWatch();
     this.stopSignalMonitor();
     this.cancelOnlineNotification();
+    // 如果自动登录开启，保留后台核心机制（WiFi监听 + workScheduler）
+    // 即使UI销毁，workScheduler仍由系统管理，WiFi监听可能在后台继续触发
+    if (this.autoLogin && this.username !== '' && this.password !== '') {
+      // 确保 workScheduler 已注册（系统管理，不受UI生命周期影响）
+      this.startBackgroundWork();
+      hilog.info(DOMAIN, TAG, 'aboutToDisappear: autoLogin=on, 保持workScheduler运行');
+      // 不停止WiFi监听和保活，留给系统处理
+      return;
+    }
+    // autoLogin off: 彻底清理
+    this.stopWiFiReconnectWatch();
     this.stopProbe();
-    if (this.keepAliveTimer !== -1) {
-      clearInterval(this.keepAliveTimer);
-      this.keepAliveTimer = -1;
-    }
+    this.stopKeepAlive();
     this.stopDndChecker();
-    if (this.netConnection !== null) {
-      try {
-        this.netConnection.unregister((err: Error): void => {
-          if (err) { hilog.warn(DOMAIN, TAG, 'Unregister WiFi monitor failed: %{public}s', err.message); }
-        });
-      } catch (e) { /* ignore */ }
-      this.netConnection = null;
-      this.wifiMonitorActive = false;
-    }
+    this.stopWifiMonitor();
+    this.stopBackgroundRunning();
+    this.stopBackgroundWork();
   }
   // ========== 配置读写 ==========
   async loadConfig(): Promise<void> {
@@ -301,8 +303,8 @@ struct Index {
           notificationContentType: notificationManager.ContentType.NOTIFICATION_CONTENT_BASIC_TEXT,
           normal: {
             title: '校园网已连接',
-            text: 'Online ' + timeStr + '  keepalive',
-            additionalText: 'CUST Campus Net Auto Login'
+            text: '已在线 ' + timeStr,
+            additionalText: 'CUST 校园网自动登录'
           }
         },
         isOngoing: true
@@ -327,7 +329,7 @@ struct Index {
   async addCurrentToWhitelist(): Promise<void> {
     let ssid = await LoginService.getCurrentSSID();
     if (ssid === '') {
-      this.statusText = 'Not connected to WiFi, cannot add';
+      this.statusText = '未连接WiFi，无法添加';
       this.statusColor = '#ff9800';
       return;
     }
@@ -386,7 +388,7 @@ struct Index {
         await this.saveConfig();
         await LoginService.addHistory('login', result.message, true);
         await this.refreshHistory();
-        this.pushNotification('Campus Net Login Success', result.message);
+        this.pushNotification('校园网登录成功', result.message);
         this.startOnlineNotification();
         // show toast, auto close after 10s
         let toastOpt: promptAction.ShowToastOptions = { message: "登录成功: " + result.message, duration: 10000 };
@@ -407,7 +409,7 @@ struct Index {
             this.startProbe();
           }
         }
-        this.pushNotification('Campus Net Login Failed', diag);
+        this.pushNotification('校园网登录失败', diag);
       }
     } catch (e) {
       this.isLoading = false;
@@ -442,7 +444,7 @@ struct Index {
       if (result.success) {
         this.statusText = '已注销: ' + result.message;
       } else if (result.message.indexOf('2300007') >= 0 || result.message.indexOf('2300028') >= 0 || result.message.indexOf('timeout') >= 0) {
-        this.statusText = 'Disconnected (server unreachable, remote logged out)';
+        this.statusText = '已断开（服务器不可达）';
       } else {
         this.statusText = '已注销: ' + result.message;
       }
@@ -452,7 +454,7 @@ struct Index {
       this.pushNotification('校园网已注销', this.statusText);
     } catch (e) {
       this.isLoading = false;
-      this.statusText = 'Disconnected (local logged out)';
+      this.statusText = '已断开（本地注销）';
       this.statusColor = '#ff9800';
     }
   }
@@ -468,7 +470,7 @@ struct Index {
       await this.saveConfig();
       await LoginService.addHistory('auto', result.message, true);
       await this.refreshHistory();
-        this.pushNotification('Campus Net Auto Login Success', result.message);
+        this.pushNotification('校园网自动登录成功', result.message);
       this.startOnlineNotification();
       // show auto-login toast, auto close after 10s
       let toastAuto: promptAction.ShowToastOptions = { message: "自动登录成功: " + result.message, duration: 10000 };
@@ -675,7 +677,7 @@ struct Index {
     this.wifiSignalLevel = 0;
     this.statusText = 'WiFi已断开，等待重新连接...';
     this.statusColor = '#ff9800';
-    LoginService.addHistory('disconnect', 'WiFi disconnected', false)
+    LoginService.addHistory('disconnect', 'WiFi已断开', false)
       .then((): Promise<void> => this.refreshHistory())
       .catch((e: Error): void => { hilog.warn(DOMAIN, TAG, 'History/save failed in onWifiDisconnected'); });
     //
@@ -750,10 +752,10 @@ struct Index {
         if (self.keepAliveOn) {
           if (currentlyInDnd) {
             self.cancelOnlineNotification();
-            self.statusText = 'DND 开启 check every 30 min';
+            self.statusText = '免打扰已开启，每30分钟检测';
             self.statusColor = '#1976d2';
           } else {
-            self.statusText = 'DND ended 恢复正常 check';
+            self.statusText = '免打扰已结束，恢复正常检测';
             self.statusColor = '#2e7d32';
             // 恢复通知
             if (self.onlineStartTime > 0) {
@@ -789,10 +791,10 @@ struct Index {
       this.isInDnd = currentlyInDnd;
       if (currentlyInDnd) {
         this.cancelOnlineNotification();
-        this.statusText = 'DND 开启 check every 30 min';
+        this.statusText = '免打扰已开启，每30分钟检测';
         this.statusColor = '#1976d2';
       } else {
-        this.statusText = 'DND ended 恢复正常 check';
+        this.statusText = '免打扰已结束，恢复正常检测';
         this.statusColor = '#2e7d32';
         if (this.onlineStartTime > 0) {
           this.startOnlineNotification();
@@ -855,16 +857,16 @@ struct Index {
   }
   getCurrentIntervalLabel(): string {
     if (this.keepAliveOn || this.keepAliveTimer !== -1) {
-      return this.isInDndPeriod() ? 'DND (30min)' : `every ${this.keepAliveInterval}s`;
+      return this.isInDndPeriod() ? '免打扰 (30分钟)' : '每' + String(this.keepAliveInterval) + '秒';
     }
-    return `every ${this.keepAliveInterval}s`;
+    return '每' + String(this.keepAliveInterval) + '秒';
   }
   // ========== 保活 ==========
   pauseAll(): void {
     this.isPaused = true;
     this.stopProbe();
     this.stopKeepAlive();
-    this.statusText = 'Auto login paused';
+    this.statusText = '自动登录已暂停';
     this.statusColor = '#ff9800';
     hilog.info(DOMAIN, TAG, '所有自动任务已暂停');
   }
@@ -878,7 +880,7 @@ struct Index {
         await self.doAutoLogin('恢复登录');
       }, 300);
     } else {
-      self.statusText = 'Resumed (enter account first)';
+      self.statusText = '已恢复（请先输入账号）';
       self.statusColor = '#ff9800';
     }
     hilog.info(DOMAIN, TAG, 'Resume task done');
@@ -914,6 +916,10 @@ struct Index {
       await backgroundTaskManager.startBackgroundRunning(this.uiContext, ['dataTransfer'], agent);
       this.backgroundTaskRunning = true;
       hilog.info(DOMAIN, TAG, '后台长时任务已启动（用于保活）');
+      // 如果有凭据，立即注册 workScheduler（不依赖首次登录成功）
+      if (this.username !== '' && this.password !== '') {
+        this.startBackgroundWork();
+      }
     } catch (e) {
       hilog.warn(DOMAIN, TAG, '启动后台长时任务失败: %{public}s', String(e as Error));
     }
@@ -995,7 +1001,7 @@ struct Index {
           normal: {
             title: title,
             text: text,
-            additionalText: 'CUST Campus Net Auto Login'
+            additionalText: 'CUST 校园网自动登录'
           }
         }
       } as notificationManager.NotificationRequest);
@@ -1009,7 +1015,7 @@ struct Index {
       Scroll() {
         Column() {
           // 标题
-          Text('CUST 校园网 Campus Net Login')
+          Text('CUST 校园网自动登录')
             .fontSize(22)
             .fontWeight(FontWeight.Bold)
             .fontColor(this.getColor('text'))
@@ -1095,7 +1101,7 @@ struct Index {
           .width('100%')
           .padding({ left: 4, right: 4, bottom: 16 })
           // 登录按钮
-          Button(this.isLoading ? 'Logining...' : 'Login')
+          Button(this.isLoading ? '登录中...' : '登录')
             .width('100%')
             .height(48)
             .fontSize(16)
@@ -1127,7 +1133,7 @@ struct Index {
             })
           // button row
           Row({ space: 12 }) {
-            Button('诊断网络')
+            Button('断开网络')
               .layoutWeight(1)
               .height(40)
               .fontSize(14)
@@ -1155,12 +1161,12 @@ struct Index {
           // SSID whitelist
           Column() {
             Row() {
-              Text(this.showWhitelist ? 'Collapse' : 'Expand')
+              Text('校园网白名单')
                 .fontSize(13)
                 .fontWeight(FontWeight.Medium)
                 .fontColor(this.getColor('textSecondary'))
               Blank()
-              Text(this.showWhitelist ? 'Collapse' : 'Expand')
+              Text(this.showWhitelist ? '收起' : '展开')
                 .fontSize(12)
                 .fontColor('#4a90d9')
                 .onClick((): void => { this.showWhitelist = !this.showWhitelist; })
@@ -1221,7 +1227,7 @@ struct Index {
                 .fontWeight(FontWeight.Medium)
                 .fontColor(this.getColor('textSecondary'))
               Blank()
-              Text(this.showDndSettings ? 'Collapse' : 'Expand')
+              Text(this.showDndSettings ? '收起' : '展开')
                 .fontSize(12)
                 .fontColor('#4a90d9')
                 .onClick((): void => { this.showDndSettings = !this.showDndSettings; })
@@ -1231,7 +1237,7 @@ struct Index {
               // 保活频率滑块
               Column({ space: 4 }) {
                 Row() {
-                  Text('Interval: ' + String(this.keepAliveInterval) + 's')
+                  Text('间隔: ' + String(this.keepAliveInterval) + '秒')
                     .fontSize(12)
                     .fontColor(this.getColor('textLabel'))
                 }
@@ -1268,7 +1274,7 @@ struct Index {
               .margin({ top: 10 })
               // DND toggle
               Row() {
-                Text('Start DND')
+                Text('开启免打扰')
                   .fontSize(12)
                   .fontColor(this.getColor('textLabel'))
                 Blank()
@@ -1291,13 +1297,13 @@ struct Index {
               // DND time range
               if (this.dndEnabled) {
                 Column({ space: 6 }) {
-                  Text('DND Time')
+                  Text('免打扰时段')
                     .fontSize(11)
                     .fontColor(this.getColor('textDim'))
                   Row({ space: 8 }) {
                     // start time
                     Column({ space: 2 }) {
-                      Text('h').fontSize(10).fontColor(this.getColor('textDim'))
+                      Text('开始').fontSize(10).fontColor(this.getColor('textDim'))
                       Row({ space: 4 }) {
                         Button('-')
                           .width(28).height(28)
@@ -1398,7 +1404,7 @@ struct Index {
                 .fontColor(this.getColor('textDim'))
             }
             if (this.keepAliveOn) {
-              Text('保活: 运行中 ' + this.getCurrentIntervalLabel() + '检测）')
+              Text('保活: 运行中（' + this.getCurrentIntervalLabel() + '检测）')
                 .fontSize(11)
                 .fontColor(this.getColor('textDim'))
             }
@@ -1428,7 +1434,7 @@ struct Index {
                   .onClick((): void => { this.clearHistory(); })
                   .margin({ right: 10 })
               }
-              Text(this.showHistory ? 'Collapse' : 'Expand')
+              Text(this.showHistory ? '收起' : '展开')
                 .fontSize(12)
                 .fontColor('#4a90d9')
                 .onClick((): void => { this.showHistory = !this.showHistory; this.refreshHistory(); })
@@ -1473,8 +1479,8 @@ struct Index {
           .backgroundColor(this.getColor('bgCard'))
           .borderRadius(10)
           Blank()
-          Text('Foreground every ' + String(this.keepAliveInterval) + 's 轮询 auto wait when server unreachable\n' +
-            (this.dndEnabled ? ('DND ' + String(this.dndStartHour) + ':00-' + String(this.dndEndHour) + ':00 every 30min') : 'minimized, system wakes every 30min'))
+          Text('前台每' + String(this.keepAliveInterval) + '秒轮询 | 服务器不可达时自动等待\n' +
+            (this.dndEnabled ? ('免打扰 ' + String(this.dndStartHour) + ':00-' + String(this.dndEndHour) + ':00 每30分钟检测') : '后台最小化后，系统每30分钟唤醒检测'))
             .fontSize(11)
             .fontColor(this.getColor('textDim'))
             .textAlign(TextAlign.Center)

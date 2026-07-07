@@ -556,6 +556,7 @@ class Index extends ViewPU {
         this.loadConfig();
     }
     aboutToDisappear(): void {
+        // UI timers - always clean up
         if (this.initTimer !== -1) {
             clearTimeout(this.initTimer);
             this.initTimer = -1;
@@ -568,27 +569,25 @@ class Index extends ViewPU {
             clearTimeout(this.connectDelayTimer);
             this.connectDelayTimer = -1;
         }
-        this.stopWiFiReconnectWatch();
         this.stopSignalMonitor();
         this.cancelOnlineNotification();
+        // 如果自动登录开启，保留后台核心机制（WiFi监听 + workScheduler）
+        // 即使UI销毁，workScheduler仍由系统管理，WiFi监听可能在后台继续触发
+        if (this.autoLogin && this.username !== '' && this.password !== '') {
+            // 确保 workScheduler 已注册（系统管理，不受UI生命周期影响）
+            this.startBackgroundWork();
+            hilog.info(DOMAIN, TAG, 'aboutToDisappear: autoLogin=on, 保持workScheduler运行');
+            // 不停止WiFi监听和保活，留给系统处理
+            return;
+        }
+        // autoLogin off: 彻底清理
+        this.stopWiFiReconnectWatch();
         this.stopProbe();
-        if (this.keepAliveTimer !== -1) {
-            clearInterval(this.keepAliveTimer);
-            this.keepAliveTimer = -1;
-        }
+        this.stopKeepAlive();
         this.stopDndChecker();
-        if (this.netConnection !== null) {
-            try {
-                this.netConnection.unregister((err: Error): void => {
-                    if (err) {
-                        hilog.warn(DOMAIN, TAG, 'Unregister WiFi monitor failed: %{public}s', err.message);
-                    }
-                });
-            }
-            catch (e) { /* ignore */ }
-            this.netConnection = null;
-            this.wifiMonitorActive = false;
-        }
+        this.stopWifiMonitor();
+        this.stopBackgroundRunning();
+        this.stopBackgroundWork();
     }
     // ========== 配置读写 ==========
     async loadConfig(): Promise<void> {
@@ -746,8 +745,8 @@ class Index extends ViewPU {
                     notificationContentType: notificationManager.ContentType.NOTIFICATION_CONTENT_BASIC_TEXT,
                     normal: {
                         title: '校园网已连接',
-                        text: 'Online ' + timeStr + '  keepalive',
-                        additionalText: 'CUST Campus Net Auto Login'
+                        text: '已在线 ' + timeStr,
+                        additionalText: 'CUST 校园网自动登录'
                     }
                 },
                 isOngoing: true
@@ -774,7 +773,7 @@ class Index extends ViewPU {
     async addCurrentToWhitelist(): Promise<void> {
         let ssid = await LoginService.getCurrentSSID();
         if (ssid === '') {
-            this.statusText = 'Not connected to WiFi, cannot add';
+            this.statusText = '未连接WiFi，无法添加';
             this.statusColor = '#ff9800';
             return;
         }
@@ -843,7 +842,7 @@ class Index extends ViewPU {
                 await this.saveConfig();
                 await LoginService.addHistory('login', result.message, true);
                 await this.refreshHistory();
-                this.pushNotification('Campus Net Login Success', result.message);
+                this.pushNotification('校园网登录成功', result.message);
                 this.startOnlineNotification();
                 // show toast, auto close after 10s
                 let toastOpt: promptAction.ShowToastOptions = { message: "登录成功: " + result.message, duration: 10000 };
@@ -865,7 +864,7 @@ class Index extends ViewPU {
                         this.startProbe();
                     }
                 }
-                this.pushNotification('Campus Net Login Failed', diag);
+                this.pushNotification('校园网登录失败', diag);
             }
         }
         catch (e) {
@@ -903,7 +902,7 @@ class Index extends ViewPU {
                 this.statusText = '已注销: ' + result.message;
             }
             else if (result.message.indexOf('2300007') >= 0 || result.message.indexOf('2300028') >= 0 || result.message.indexOf('timeout') >= 0) {
-                this.statusText = 'Disconnected (server unreachable, remote logged out)';
+                this.statusText = '已断开（服务器不可达）';
             }
             else {
                 this.statusText = '已注销: ' + result.message;
@@ -915,7 +914,7 @@ class Index extends ViewPU {
         }
         catch (e) {
             this.isLoading = false;
-            this.statusText = 'Disconnected (local logged out)';
+            this.statusText = '已断开（本地注销）';
             this.statusColor = '#ff9800';
         }
     }
@@ -931,7 +930,7 @@ class Index extends ViewPU {
             await this.saveConfig();
             await LoginService.addHistory('auto', result.message, true);
             await this.refreshHistory();
-            this.pushNotification('Campus Net Auto Login Success', result.message);
+            this.pushNotification('校园网自动登录成功', result.message);
             this.startOnlineNotification();
             // show auto-login toast, auto close after 10s
             let toastAuto: promptAction.ShowToastOptions = { message: "自动登录成功: " + result.message, duration: 10000 };
@@ -1148,7 +1147,7 @@ class Index extends ViewPU {
         this.wifiSignalLevel = 0;
         this.statusText = 'WiFi已断开，等待重新连接...';
         this.statusColor = '#ff9800';
-        LoginService.addHistory('disconnect', 'WiFi disconnected', false)
+        LoginService.addHistory('disconnect', 'WiFi已断开', false)
             .then((): Promise<void> => this.refreshHistory())
             .catch((e: Error): void => { hilog.warn(DOMAIN, TAG, 'History/save failed in onWifiDisconnected'); });
         //
@@ -1222,11 +1221,11 @@ class Index extends ViewPU {
                 if (self.keepAliveOn) {
                     if (currentlyInDnd) {
                         self.cancelOnlineNotification();
-                        self.statusText = 'DND 开启 check every 30 min';
+                        self.statusText = '免打扰已开启，每30分钟检测';
                         self.statusColor = '#1976d2';
                     }
                     else {
-                        self.statusText = 'DND ended 恢复正常 check';
+                        self.statusText = '免打扰已结束，恢复正常检测';
                         self.statusColor = '#2e7d32';
                         // 恢复通知
                         if (self.onlineStartTime > 0) {
@@ -1262,11 +1261,11 @@ class Index extends ViewPU {
             this.isInDnd = currentlyInDnd;
             if (currentlyInDnd) {
                 this.cancelOnlineNotification();
-                this.statusText = 'DND 开启 check every 30 min';
+                this.statusText = '免打扰已开启，每30分钟检测';
                 this.statusColor = '#1976d2';
             }
             else {
-                this.statusText = 'DND ended 恢复正常 check';
+                this.statusText = '免打扰已结束，恢复正常检测';
                 this.statusColor = '#2e7d32';
                 if (this.onlineStartTime > 0) {
                     this.startOnlineNotification();
@@ -1328,16 +1327,16 @@ class Index extends ViewPU {
     }
     getCurrentIntervalLabel(): string {
         if (this.keepAliveOn || this.keepAliveTimer !== -1) {
-            return this.isInDndPeriod() ? 'DND (30min)' : `every ${this.keepAliveInterval}s`;
+            return this.isInDndPeriod() ? '免打扰 (30分钟)' : '每' + String(this.keepAliveInterval) + '秒';
         }
-        return `every ${this.keepAliveInterval}s`;
+        return '每' + String(this.keepAliveInterval) + '秒';
     }
     // ========== 保活 ==========
     pauseAll(): void {
         this.isPaused = true;
         this.stopProbe();
         this.stopKeepAlive();
-        this.statusText = 'Auto login paused';
+        this.statusText = '自动登录已暂停';
         this.statusColor = '#ff9800';
         hilog.info(DOMAIN, TAG, '所有自动任务已暂停');
     }
@@ -1352,7 +1351,7 @@ class Index extends ViewPU {
             }, 300);
         }
         else {
-            self.statusText = 'Resumed (enter account first)';
+            self.statusText = '已恢复（请先输入账号）';
             self.statusColor = '#ff9800';
         }
         hilog.info(DOMAIN, TAG, 'Resume task done');
@@ -1388,6 +1387,10 @@ class Index extends ViewPU {
             await backgroundTaskManager.startBackgroundRunning(this.uiContext, ['dataTransfer'], agent);
             this.backgroundTaskRunning = true;
             hilog.info(DOMAIN, TAG, '后台长时任务已启动（用于保活）');
+            // 如果有凭据，立即注册 workScheduler（不依赖首次登录成功）
+            if (this.username !== '' && this.password !== '') {
+                this.startBackgroundWork();
+            }
         }
         catch (e) {
             hilog.warn(DOMAIN, TAG, '启动后台长时任务失败: %{public}s', String(e as Error));
@@ -1473,7 +1476,7 @@ class Index extends ViewPU {
                     normal: {
                         title: title,
                         text: text,
-                        additionalText: 'CUST Campus Net Auto Login'
+                        additionalText: 'CUST 校园网自动登录'
                     }
                 }
             } as notificationManager.NotificationRequest);
@@ -1504,7 +1507,7 @@ class Index extends ViewPU {
         }, Column);
         this.observeComponentCreation2((elmtId, isInitialRender) => {
             // 标题
-            Text.create('CUST 校园网 Campus Net Login');
+            Text.create('CUST 校园网自动登录');
             // 标题
             Text.fontSize(22);
             // 标题
@@ -1673,7 +1676,7 @@ class Index extends ViewPU {
         Row.pop();
         this.observeComponentCreation2((elmtId, isInitialRender) => {
             // 登录按钮
-            Button.createWithLabel(this.isLoading ? 'Logining...' : 'Login');
+            Button.createWithLabel(this.isLoading ? '登录中...' : '登录');
             // 登录按钮
             Button.width('100%');
             // 登录按钮
@@ -1745,7 +1748,7 @@ class Index extends ViewPU {
             Row.margin({ top: 12 });
         }, Row);
         this.observeComponentCreation2((elmtId, isInitialRender) => {
-            Button.createWithLabel('诊断网络');
+            Button.createWithLabel('断开网络');
             Button.layoutWeight(1);
             Button.height(40);
             Button.fontSize(14);
@@ -1793,7 +1796,7 @@ class Index extends ViewPU {
             Row.width('100%');
         }, Row);
         this.observeComponentCreation2((elmtId, isInitialRender) => {
-            Text.create(this.showWhitelist ? 'Collapse' : 'Expand');
+            Text.create('校园网白名单');
             Text.fontSize(13);
             Text.fontWeight(FontWeight.Medium);
             Text.fontColor(this.getColor('textSecondary'));
@@ -1804,7 +1807,7 @@ class Index extends ViewPU {
         }, Blank);
         Blank.pop();
         this.observeComponentCreation2((elmtId, isInitialRender) => {
-            Text.create(this.showWhitelist ? 'Collapse' : 'Expand');
+            Text.create(this.showWhitelist ? '收起' : '展开');
             Text.fontSize(12);
             Text.fontColor('#4a90d9');
             Text.onClick((): void => { this.showWhitelist = !this.showWhitelist; });
@@ -1927,7 +1930,7 @@ class Index extends ViewPU {
         }, Blank);
         Blank.pop();
         this.observeComponentCreation2((elmtId, isInitialRender) => {
-            Text.create(this.showDndSettings ? 'Collapse' : 'Expand');
+            Text.create(this.showDndSettings ? '收起' : '展开');
             Text.fontSize(12);
             Text.fontColor('#4a90d9');
             Text.onClick((): void => { this.showDndSettings = !this.showDndSettings; });
@@ -1951,7 +1954,7 @@ class Index extends ViewPU {
                         Row.width('100%');
                     }, Row);
                     this.observeComponentCreation2((elmtId, isInitialRender) => {
-                        Text.create('Interval: ' + String(this.keepAliveInterval) + 's');
+                        Text.create('间隔: ' + String(this.keepAliveInterval) + '秒');
                         Text.fontSize(12);
                         Text.fontColor(this.getColor('textLabel'));
                     }, Text);
@@ -2012,7 +2015,7 @@ class Index extends ViewPU {
                         Row.margin({ top: 8 });
                     }, Row);
                     this.observeComponentCreation2((elmtId, isInitialRender) => {
-                        Text.create('Start DND');
+                        Text.create('开启免打扰');
                         Text.fontSize(12);
                         Text.fontColor(this.getColor('textLabel'));
                     }, Text);
@@ -2053,7 +2056,7 @@ class Index extends ViewPU {
                                     Column.borderRadius(8);
                                 }, Column);
                                 this.observeComponentCreation2((elmtId, isInitialRender) => {
-                                    Text.create('DND Time');
+                                    Text.create('免打扰时段');
                                     Text.fontSize(11);
                                     Text.fontColor(this.getColor('textDim'));
                                 }, Text);
@@ -2068,7 +2071,7 @@ class Index extends ViewPU {
                                     Column.create({ space: 2 });
                                 }, Column);
                                 this.observeComponentCreation2((elmtId, isInitialRender) => {
-                                    Text.create('h');
+                                    Text.create('开始');
                                     Text.fontSize(10);
                                     Text.fontColor(this.getColor('textDim'));
                                 }, Text);
@@ -2249,7 +2252,7 @@ class Index extends ViewPU {
             if (this.keepAliveOn) {
                 this.ifElseBranchUpdateFunction(0, () => {
                     this.observeComponentCreation2((elmtId, isInitialRender) => {
-                        Text.create('保活: 运行中 ' + this.getCurrentIntervalLabel() + '检测）');
+                        Text.create('保活: 运行中（' + this.getCurrentIntervalLabel() + '检测）');
                         Text.fontSize(11);
                         Text.fontColor(this.getColor('textDim'));
                     }, Text);
@@ -2332,7 +2335,7 @@ class Index extends ViewPU {
         }, If);
         If.pop();
         this.observeComponentCreation2((elmtId, isInitialRender) => {
-            Text.create(this.showHistory ? 'Collapse' : 'Expand');
+            Text.create(this.showHistory ? '收起' : '展开');
             Text.fontSize(12);
             Text.fontColor('#4a90d9');
             Text.onClick((): void => { this.showHistory = !this.showHistory; this.refreshHistory(); });
@@ -2419,8 +2422,8 @@ class Index extends ViewPU {
         }, Blank);
         Blank.pop();
         this.observeComponentCreation2((elmtId, isInitialRender) => {
-            Text.create('Foreground every ' + String(this.keepAliveInterval) + 's 轮询 auto wait when server unreachable\n' +
-                (this.dndEnabled ? ('DND ' + String(this.dndStartHour) + ':00-' + String(this.dndEndHour) + ':00 every 30min') : 'minimized, system wakes every 30min'));
+            Text.create('前台每' + String(this.keepAliveInterval) + '秒轮询 | 服务器不可达时自动等待\n' +
+                (this.dndEnabled ? ('免打扰 ' + String(this.dndStartHour) + ':00-' + String(this.dndEndHour) + ':00 每30分钟检测') : '后台最小化后，系统每30分钟唤醒检测'));
             Text.fontSize(11);
             Text.fontColor(this.getColor('textDim'));
             Text.textAlign(TextAlign.Center);

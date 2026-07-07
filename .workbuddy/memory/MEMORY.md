@@ -3,10 +3,18 @@
 ## 项目概述
 HarmonyOS 校园网自动登录应用（长春理工大学 Dr.COM ePortal），Bundle Name: com.campus.netlogin，目标 SDK 5.0.0(12)。
 
-## 2026-07-06 BUG 修复记录
-- 从 Index.ets.recovered 恢复为基础（更完整），修复 6 类致命编译错误 + 12 个逻辑/资源问题
-- 根目录 Python 修复脚本已清除（编码损坏源头）
-- 所有 .ets 文件括号平衡已验证
+## 2026-07-07 BUG 修复记录
+
+### BUG1-3: UI 修复
+- 按钮"诊断网络"→"断开网络"
+- 白名单标题修复（Collapse/Expand→校园网白名单+收起/展开）
+- 前端所有英文→中文翻译（通知、按钮、状态、DND面板、保活标签等60+处）
+
+### BUG4: 后台自动登录机制重构
+- `aboutToDisappear()`: autoLogin开启时保留workScheduler，不停止WiFi监听
+- `ensureBackgroundRunning()`: 有凭据时立即注册workScheduler
+- `CampusWorkExtension` 重写：WiFi状态检测 → 偏好存储读凭据 → 独立白名单检查 → 登录 → 通知
+- 关键架构：workScheduler是APP销毁后唯一的后台保活机制，30秒间隔由系统管理
 
 ## 技术栈
 - HarmonyOS ArkTS (Stage 模型)
